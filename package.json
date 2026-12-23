@@ -1,0 +1,10 @@
+{
+  "name": "pedido-frentes",
+  "version": "1.0.0",
+  "description": "SOLA Cocinas · informe Pedido frentes a partir del JSON de proyecto de Coohom (web estática para GitHub Pages)",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/pruebas.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,368 @@
+{
+ "order": "VETA VERTICAL L",
+ "veta": "V",
+ "formato": "antiguo",
+ "nfrentes": 17,
+ "nmuebles": 9,
+ "walls": [
+  [
+   1,
+   0,
+   2362
+  ],
+  [
+   2,
+   2622,
+   4434
+  ]
+ ],
+ "piezas": [
+  {
+   "id": "A",
+   "nombre": "Puerta izquierda",
+   "alto": 837,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 15,
+   "z0": 68.5
+  },
+  {
+   "id": "B1",
+   "nombre": "Frente cajón",
+   "alto": 147,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 600,
+   "z0": 758.5
+  },
+  {
+   "id": "B2",
+   "nombre": "Frente semi",
+   "alto": 267,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 600,
+   "z0": 488.5
+  },
+  {
+   "id": "B3",
+   "nombre": "Frente cace",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 600,
+   "z0": 68.5
+  },
+  {
+   "id": "C1",
+   "nombre": "Frente cace superior",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 1200,
+   "z0": 488.5
+  },
+  {
+   "id": "C2",
+   "nombre": "Frente cace",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 1200,
+   "z0": 68.5
+  },
+  {
+   "id": "D",
+   "nombre": "Puerta derecha",
+   "alto": 837,
+   "ancho": 547,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1815,
+   "z0": 68.5
+  },
+  {
+   "id": "E",
+   "nombre": "Puerta izquierda",
+   "alto": 837,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2637,
+   "z0": 68.5
+  },
+  {
+   "id": "F1",
+   "nombre": "Frente cajón",
+   "alto": 147,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3222,
+   "z0": 758.5
+  },
+  {
+   "id": "F2",
+   "nombre": "Frente semi",
+   "alto": 267,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3222,
+   "z0": 488.5
+  },
+  {
+   "id": "F3",
+   "nombre": "Frente cace",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3222,
+   "z0": 68.5
+  },
+  {
+   "id": "G1",
+   "nombre": "Frente cace superior",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "blue",
+   "costado": false,
+   "extra": false,
+   "u0": 3822,
+   "z0": 488.5
+  },
+  {
+   "id": "G2",
+   "nombre": "Frente cace",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "blue",
+   "costado": false,
+   "extra": false,
+   "u0": 3822,
+   "z0": 68.5
+  },
+  {
+   "id": "J1",
+   "nombre": "Puerta superior",
+   "alto": 447,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "pink",
+   "costado": false,
+   "extra": false,
+   "u0": 2622,
+   "z0": 1898.5
+  },
+  {
+   "id": "J2",
+   "nombre": "Puerta inferior",
+   "alto": 447,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "pink",
+   "costado": false,
+   "extra": false,
+   "u0": 2622,
+   "z0": 1448.5
+  },
+  {
+   "id": "K",
+   "nombre": "Puerta izquierda",
+   "alto": 897,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3237,
+   "z0": 1448.5
+  },
+  {
+   "id": "M",
+   "nombre": "Puerta derecha",
+   "alto": 897,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3837,
+   "z0": 1448.5
+  }
+ ],
+ "tramos": [
+  [
+   "A",
+   [
+    [
+     "no",
+     "A"
+    ]
+   ]
+  ],
+  [
+   "B",
+   [
+    [
+     "continúa",
+     "B1,B2,B3"
+    ]
+   ]
+  ],
+  [
+   "C",
+   [
+    [
+     "continúa",
+     "C1,C2"
+    ]
+   ]
+  ],
+  [
+   "D",
+   [
+    [
+     "no",
+     "D"
+    ]
+   ]
+  ],
+  [
+   "E",
+   [
+    [
+     "no",
+     "E"
+    ]
+   ]
+  ],
+  [
+   "F",
+   [
+    [
+     "continúa",
+     "F1,F2,F3"
+    ]
+   ]
+  ],
+  [
+   "G",
+   [
+    [
+     "continúa",
+     "G1,G2"
+    ]
+   ]
+  ],
+  [
+   "J",
+   [
+    [
+     "continúa",
+     "J1,J2"
+    ]
+   ]
+  ],
+  [
+   "K",
+   [
+    [
+     "no",
+     "K"
+    ]
+   ]
+  ],
+  [
+   "M",
+   [
+    [
+     "no",
+     "M"
+    ]
+   ]
+  ]
+ ]
+}

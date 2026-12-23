@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pedido frentes · SOLA</title>
+<meta name="description" content="Genera el informe de frentes (croquis, piezas y continuación de veta) a partir del JSON de proyecto de Coohom.">
+<link rel="icon" href="img/logo-sola.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="barra">
+  <div class="barra-in">
+    <img src="img/logo-sola.png" alt="SOLA" class="logo">
+    <span class="titulo">Pedido frentes</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="carga" class="carga">
+    <label id="zona" class="zona" for="archivo" tabindex="0">
+      <input type="file" id="archivo" accept=".json,application/json" hidden>
+      <span class="zona-t">Arrastra aquí el JSON de proyecto de Coohom</span>
+      <span class="zona-s">o pulsa para elegirlo</span>
+    </label>
+    <p class="privado">El archivo no sale de tu ordenador: el informe se calcula en el navegador.</p>
+    <p id="error" class="error" role="alert" aria-live="polite"></p>
+  </section>
+
+  <section id="resultado" class="resultado" hidden>
+    <div class="resumen">
+      <div>
+        <div id="pedido" class="pedido"></div>
+        <div id="datos" class="datos"></div>
+      </div>
+      <button type="button" id="otro" class="boton sec">Abrir otro JSON</button>
+    </div>
+    <div id="pestanas" class="pestanas" role="tablist" aria-label="Informes por acabado"></div>
+    <div class="acciones">
+      <button type="button" id="imprimir" class="boton">Imprimir o guardar PDF</button>
+      <button type="button" id="descargar" class="boton sec">Descargar HTML</button>
+      <button type="button" id="descargar-todos" class="boton sec" hidden>Descargar todos</button>
+    </div>
+    <div id="informes"></div>
+  </section>
+</main>
+
+<footer class="pie">SOLA Cocinas · Pedido frentes <span id="version"></span></footer>
+
+<script src="js/logo.js"></script>
+<script src="js/calculo.js"></script>
+<script src="js/informe.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

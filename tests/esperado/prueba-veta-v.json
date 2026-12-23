@@ -1,0 +1,174 @@
+{
+ "order": "PRUEBA VETA V",
+ "veta": "V",
+ "formato": "antiguo",
+ "nfrentes": 8,
+ "nmuebles": 5,
+ "walls": [
+  [
+   1,
+   0,
+   2398.5
+  ]
+ ],
+ "piezas": [
+  {
+   "id": "A",
+   "nombre": "Puerta izquierda",
+   "alto": 837,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1.5,
+   "z0": 70
+  },
+  {
+   "id": "B1",
+   "nombre": "Frente cace superior",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 601.5,
+   "z0": 490
+  },
+  {
+   "id": "B2",
+   "nombre": "Frente cace",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 601.5,
+   "z0": 70
+  },
+  {
+   "id": "C1",
+   "nombre": "Frente cajón",
+   "alto": 147,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 1201.5,
+   "z0": 760
+  },
+  {
+   "id": "C2",
+   "nombre": "Frente semi",
+   "alto": 267,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 1201.5,
+   "z0": 490
+  },
+  {
+   "id": "C3",
+   "nombre": "Frente cace",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 1201.5,
+   "z0": 70
+  },
+  {
+   "id": "D1",
+   "nombre": "Puerta superior",
+   "alto": 1397,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 1801.5,
+   "z0": 910
+  },
+  {
+   "id": "D2",
+   "nombre": "Puerta inferior",
+   "alto": 837,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 1801.5,
+   "z0": 70
+  }
+ ],
+ "tramos": [
+  [
+   "A",
+   [
+    [
+     "no",
+     "A"
+    ]
+   ]
+  ],
+  [
+   "B",
+   [
+    [
+     "continúa",
+     "B1,B2"
+    ]
+   ]
+  ],
+  [
+   "C",
+   [
+    [
+     "continúa",
+     "C1,C2,C3"
+    ]
+   ]
+  ],
+  [
+   "D",
+   [
+    [
+     "continúa",
+     "D1,D2"
+    ]
+   ]
+  ]
+ ]
+}

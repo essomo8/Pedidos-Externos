@@ -1,0 +1,53 @@
+# Pedido frentes · SOLA Cocinas
+
+Web para generar el informe **Pedido frentes** a partir del JSON de proyecto que exporta Coohom. El informe incluye el croquis de los frentes, la tabla de piezas y la continuación de veta.
+
+- **Sin servidor:** todo se calcula en el navegador y el JSON no se sube a ningún sitio.
+- **Sin instalación:** se abre la página, se arrastra el JSON y sale el informe.
+- **Un informe por acabado:** si la cocina lleva dos acabados, salen dos.
+- **Salida:** se imprime o se guarda en PDF desde el navegador, o se descarga como HTML.
+
+## Publicarla en GitHub Pages
+1. Crea un repositorio en GitHub, por ejemplo `pedido-frentes`, y sube todo el contenido de esta carpeta, con la carpeta `.github` incluida. Puedes hacerlo con *Add file → Upload files* o con Git:
+   ```
+   git remote add origin https://github.com/USUARIO/pedido-frentes.git
+   git push -u origin main
+   ```
+2. En el repositorio, entra en **Settings → Pages**.
+3. En *Build and deployment*, elige **Source: Deploy from a branch**, la rama **main** y la carpeta **/ (root)**, y guarda.
+4. Al cabo de uno o dos minutos la web estará en `https://USUARIO.github.io/pedido-frentes/`.
+
+> **Repositorio privado:** GitHub Pages en repositorios privados solo funciona con algunos planes de pago de GitHub. Con un repositorio público, el código queda visible, pero no los JSON: esos nunca salen del ordenador de quien usa la web.
+
+## Uso
+1. Abre la web y arrastra el **JSON de proyecto** de Coohom (no el del applet), o pulsa para elegirlo.
+2. Si hay varios acabados, cada informe sale en su pestaña.
+3. **Imprimir o guardar PDF** imprime el informe de la pestaña abierta; en el diálogo del navegador elige "Guardar como PDF".
+4. **Descargar HTML** guarda el informe como una página autónoma. **Descargar todos** guarda uno por acabado.
+
+Para probarla sin publicarla, abre `index.html` con doble clic: funciona igual.
+
+## Estructura
+| Ruta | Contenido |
+|---|---|
+| `index.html`, `css/app.css`, `js/app.js` | Interfaz: carga del JSON, pestañas, imprimir y descargar |
+| `js/calculo.js` | Cálculo: frentes, paredes, apoyados, columnas, letras, continuación |
+| `js/informe.js` | Dibujo del informe: croquis, tabla y muebles con continuación (SVG) |
+| `js/logo.js`, `img/logo-sola.png` | Logo SOLA |
+| `docs/especificacion.md` | Reglas completas del informe |
+| `tests/` | Pruebas automáticas con JSON reducidos de pedidos reales |
+| `herramientas/` | Reducir un JSON para pruebas y regenerar los resultados de referencia |
+
+## Pruebas
+Hace falta Node 18 o superior; no hay que instalar dependencias.
+```
+npm test
+```
+GitHub las ejecuta solo en cada subida (pestaña *Actions*).
+
+## Añadir un pedido de prueba
+```
+node herramientas/reducir-json.js PEDIDO.json tests/datos/nombre.json
+node herramientas/actualizar-esperado.js
+```
+Revisa el informe de ese pedido en la web antes de guardar el resultado como referencia.

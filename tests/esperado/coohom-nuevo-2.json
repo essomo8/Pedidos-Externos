@@ -1,0 +1,593 @@
+{
+ "order": "PEDIDO PRUEBA COOHOM NUEVO 2",
+ "veta": "V",
+ "formato": "nuevo",
+ "nfrentes": 26,
+ "nmuebles": 15,
+ "walls": [
+  [
+   1,
+   0,
+   650
+  ],
+  [
+   2,
+   910,
+   3310
+  ],
+  [
+   3,
+   3570,
+   5089
+  ]
+ ],
+ "piezas": [
+  {
+   "id": "A",
+   "nombre": "Costado de sobreponer",
+   "alto": 1445,
+   "ancho": 603,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "CFS60.148",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 1,
+   "z0": 2.5
+  },
+  {
+   "id": "B1",
+   "nombre": "Frente",
+   "alto": 40,
+   "ancho": 600,
+   "grosor": 18,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 20,
+   "z0": 1410
+  },
+  {
+   "id": "B2",
+   "nombre": "Cajón superior",
+   "alto": 147,
+   "ancho": 597,
+   "grosor": 18,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 21.5,
+   "z0": 741.5
+  },
+  {
+   "id": "B3",
+   "nombre": "Cajón central",
+   "alto": 237,
+   "ancho": 597,
+   "grosor": 18,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 21.5,
+   "z0": 501.5
+  },
+  {
+   "id": "B4",
+   "nombre": "Cajón inferior",
+   "alto": 387,
+   "ancho": 597,
+   "grosor": 18,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 21.5,
+   "z0": 111.5
+  },
+  {
+   "id": "C",
+   "nombre": "Regleta",
+   "alto": 1442,
+   "ancho": 27,
+   "grosor": 18,
+   "acabado": "425-MENTA MATE",
+   "ref": "RBZ90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 621.5,
+   "z0": 6.5
+  },
+  {
+   "id": "D",
+   "nombre": "Regleta",
+   "alto": 887,
+   "ancho": 27,
+   "grosor": 18,
+   "acabado": "425-MENTA MATE",
+   "ref": "RBZ90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 911.5,
+   "z0": 1.5
+  },
+  {
+   "id": "E1",
+   "nombre": "Gaveta superior",
+   "alto": 147,
+   "ancho": 897,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "BPL3C90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 941.5,
+   "z0": 741.5
+  },
+  {
+   "id": "E2",
+   "nombre": "Gaveta central",
+   "alto": 237,
+   "ancho": 897,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "BPL3C90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 941.5,
+   "z0": 501.5
+  },
+  {
+   "id": "E3",
+   "nombre": "Gaveta inferior",
+   "alto": 387,
+   "ancho": 897,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "BPL3C90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 941.5,
+   "z0": 111.5
+  },
+  {
+   "id": "F1",
+   "nombre": "Cajón",
+   "alto": 147,
+   "ancho": 797,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "B3C80",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1841.5,
+   "z0": 741.5
+  },
+  {
+   "id": "F2",
+   "nombre": "Cacerolero superior",
+   "alto": 237,
+   "ancho": 797,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "B3C80",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1841.5,
+   "z0": 501.5
+  },
+  {
+   "id": "F3",
+   "nombre": "Cacerolero inferior",
+   "alto": 387,
+   "ancho": 797,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "B3C80",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1841.5,
+   "z0": 111.5
+  },
+  {
+   "id": "G",
+   "nombre": "Regleta ciego izq",
+   "alto": 777,
+   "ancho": 50,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 4154,
+   "z0": 111
+  },
+  {
+   "id": "J",
+   "nombre": "Panel frontal fijo izq",
+   "alto": 777,
+   "ancho": 50,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4170,
+   "z0": 111
+  },
+  {
+   "id": "K",
+   "nombre": "Puerta",
+   "alto": 778,
+   "ancho": 398,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4221,
+   "z0": 111
+  },
+  {
+   "id": "M",
+   "nombre": "Puerta",
+   "alto": 777,
+   "ancho": 447,
+   "grosor": 18,
+   "acabado": "425-MENTA MATE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4621.5,
+   "z0": 111.5
+  },
+  {
+   "id": "N",
+   "nombre": "Costado de sobreponer",
+   "alto": 890,
+   "ancho": 603,
+   "grosor": 19,
+   "acabado": "425-MENTA MATE",
+   "ref": "CFS60.90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 5070,
+   "z0": 2.5
+  },
+  {
+   "id": "P",
+   "nombre": "Costado de sobreponer",
+   "alto": 603,
+   "ancho": 650,
+   "grosor": 12,
+   "acabado": "425-MENTA MATE",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 0,
+   "z0": 1462
+  },
+  {
+   "id": "Q",
+   "nombre": "Regleta",
+   "alto": 997,
+   "ancho": 27,
+   "grosor": 18,
+   "acabado": "279-VISON R1007-ANT",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 911.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "R",
+   "nombre": "Puerta",
+   "alto": 997,
+   "ancho": 447,
+   "grosor": 18,
+   "acabado": "279-VISON R1007-ANT",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 941.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "S",
+   "nombre": "Puerta",
+   "alto": 997,
+   "ancho": 447,
+   "grosor": 18,
+   "acabado": "279-VISON R1007-ANT",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1391.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "T",
+   "nombre": "Puerta",
+   "alto": 997,
+   "ancho": 447,
+   "grosor": 18,
+   "acabado": "279-VISON R1007-ANT",
+   "ref": "A109.2P90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1841.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "U",
+   "nombre": "Puerta",
+   "alto": 997,
+   "ancho": 447,
+   "grosor": 18,
+   "acabado": "279-VISON R1007-ANT",
+   "ref": "A109.2P90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2291.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "V",
+   "nombre": "Costado de sobreponer",
+   "alto": 1000,
+   "ancho": 353,
+   "grosor": 12,
+   "acabado": "279-VISON R1007-ANT",
+   "ref": "CFS12.35.120",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 2740,
+   "z0": 1450
+  },
+  {
+   "id": "W",
+   "nombre": "Costado de sobreponer",
+   "alto": 1000,
+   "ancho": 550,
+   "grosor": 12,
+   "acabado": "279-VISON R1007-ANT",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 2760,
+   "z0": 1450
+  }
+ ],
+ "tramos": [
+  [
+   "A",
+   [
+    [
+     "no",
+     "A"
+    ]
+   ]
+  ],
+  [
+   "B",
+   [
+    [
+     "no",
+     "B1"
+    ],
+    [
+     "no",
+     "B2,B3,B4"
+    ]
+   ]
+  ],
+  [
+   "C",
+   [
+    [
+     "no",
+     "C"
+    ]
+   ]
+  ],
+  [
+   "D",
+   [
+    [
+     "no",
+     "D"
+    ]
+   ]
+  ],
+  [
+   "E",
+   [
+    [
+     "no",
+     "E1,E2,E3"
+    ]
+   ]
+  ],
+  [
+   "F",
+   [
+    [
+     "no",
+     "F1,F2,F3"
+    ]
+   ]
+  ],
+  [
+   "G",
+   [
+    [
+     "no",
+     "G"
+    ]
+   ]
+  ],
+  [
+   "J",
+   [
+    [
+     "no",
+     "J"
+    ]
+   ]
+  ],
+  [
+   "K",
+   [
+    [
+     "no",
+     "K"
+    ]
+   ]
+  ],
+  [
+   "M",
+   [
+    [
+     "no",
+     "M"
+    ]
+   ]
+  ],
+  [
+   "N",
+   [
+    [
+     "no",
+     "N"
+    ]
+   ]
+  ],
+  [
+   "P",
+   [
+    [
+     "no",
+     "P"
+    ]
+   ]
+  ],
+  [
+   "Q",
+   [
+    [
+     "no",
+     "Q"
+    ]
+   ]
+  ],
+  [
+   "R",
+   [
+    [
+     "no",
+     "R"
+    ]
+   ]
+  ],
+  [
+   "S",
+   [
+    [
+     "no",
+     "S"
+    ]
+   ]
+  ],
+  [
+   "T",
+   [
+    [
+     "no",
+     "T"
+    ]
+   ]
+  ],
+  [
+   "U",
+   [
+    [
+     "no",
+     "U"
+    ]
+   ]
+  ],
+  [
+   "V",
+   [
+    [
+     "no",
+     "V"
+    ]
+   ]
+  ],
+  [
+   "W",
+   [
+    [
+     "no",
+     "W"
+    ]
+   ]
+  ]
+ ]
+}

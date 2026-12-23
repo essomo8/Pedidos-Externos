@@ -1,0 +1,837 @@
+{
+ "order": "PEDIDO PRUEBA COOHOM NUEVO 1",
+ "veta": "V",
+ "formato": "nuevo",
+ "nfrentes": 38,
+ "nmuebles": 25,
+ "walls": [
+  [
+   1,
+   0,
+   300
+  ],
+  [
+   2,
+   560,
+   3527.5
+  ],
+  [
+   3,
+   3787.5,
+   5074
+  ],
+  [
+   4,
+   5334,
+   7172
+  ],
+  [
+   5,
+   7432,
+   9270
+  ]
+ ],
+ "piezas": [
+  {
+   "id": "A",
+   "nombre": "Costado de sobreponer",
+   "alto": 900,
+   "ancho": 603,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "CFS60.90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 560,
+   "z0": 10
+  },
+  {
+   "id": "B",
+   "nombre": "Puerta base",
+   "alto": 807,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 580.5,
+   "z0": 71.5
+  },
+  {
+   "id": "C",
+   "nombre": "Cajón",
+   "alto": 807,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "BF1C1CIG.60.84",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1180.5,
+   "z0": 71.5
+  },
+  {
+   "id": "D",
+   "nombre": "Puerta base",
+   "alto": 807,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1780.5,
+   "z0": 71.5
+  },
+  {
+   "id": "E1",
+   "nombre": "Gaveta superior",
+   "alto": 137,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "BPL3CG.60.84",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 2380.5,
+   "z0": 741.5
+  },
+  {
+   "id": "E2",
+   "nombre": "Gaveta central",
+   "alto": 247,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "BPL3CG.60.84",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 2380.5,
+   "z0": 491.5
+  },
+  {
+   "id": "E3",
+   "nombre": "Gaveta inferior",
+   "alto": 387,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "BPL3CG.60.84",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 2380.5,
+   "z0": 71.5
+  },
+  {
+   "id": "F1",
+   "nombre": "Cajón",
+   "alto": 137,
+   "ancho": 397,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.40.84",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2980.5,
+   "z0": 741.5
+  },
+  {
+   "id": "F2",
+   "nombre": "Cacerolero superior",
+   "alto": 247,
+   "ancho": 397,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.40.84",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2980.5,
+   "z0": 491.5
+  },
+  {
+   "id": "F3",
+   "nombre": "Cacerolero inferior",
+   "alto": 387,
+   "ancho": 397,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.40.84",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2980.5,
+   "z0": 71.5
+  },
+  {
+   "id": "G",
+   "nombre": "Regleta",
+   "alto": 807,
+   "ancho": 54,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "RBG.81",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3380.5,
+   "z0": 71.5
+  },
+  {
+   "id": "J",
+   "nombre": "Costado de sobreponer",
+   "alto": 2282,
+   "ancho": 603,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "CFS60.230",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 3787.5,
+   "z0": 70
+  },
+  {
+   "id": "K1",
+   "nombre": "Puerta base sola",
+   "alto": 577,
+   "ancho": 597,
+   "grosor": 22,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3808,
+   "z0": 1751.5
+  },
+  {
+   "id": "K2",
+   "nombre": "Cajón",
+   "alto": 137,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3808,
+   "z0": 741.5
+  },
+  {
+   "id": "K3",
+   "nombre": "Cacerolero superior",
+   "alto": 247,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3808,
+   "z0": 491.5
+  },
+  {
+   "id": "K4",
+   "nombre": "Cacerolero inferior",
+   "alto": 387,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3808,
+   "z0": 71.5
+  },
+  {
+   "id": "M",
+   "nombre": "Regleta",
+   "alto": 2337,
+   "ancho": 76,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4998,
+   "z0": 11.5
+  },
+  {
+   "id": "N",
+   "nombre": "Costado de sobreponer",
+   "alto": 900,
+   "ancho": 490,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 5334,
+   "z0": 10
+  },
+  {
+   "id": "P1",
+   "nombre": "Cajón",
+   "alto": 137,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "blue",
+   "costado": false,
+   "extra": false,
+   "u0": 5354.5,
+   "z0": 741.5
+  },
+  {
+   "id": "P2",
+   "nombre": "Cacerolero superior",
+   "alto": 247,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "blue",
+   "costado": false,
+   "extra": false,
+   "u0": 5354.5,
+   "z0": 491.5
+  },
+  {
+   "id": "P3",
+   "nombre": "Cacerolero inferior",
+   "alto": 387,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "blue",
+   "costado": false,
+   "extra": false,
+   "u0": 5354.5,
+   "z0": 71.5
+  },
+  {
+   "id": "Q1",
+   "nombre": "Cajón",
+   "alto": 137,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "pink",
+   "costado": false,
+   "extra": false,
+   "u0": 5954.5,
+   "z0": 741.5
+  },
+  {
+   "id": "Q2",
+   "nombre": "Cacerolero superior",
+   "alto": 247,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "pink",
+   "costado": false,
+   "extra": false,
+   "u0": 5954.5,
+   "z0": 491.5
+  },
+  {
+   "id": "Q3",
+   "nombre": "Cacerolero inferior",
+   "alto": 387,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "pink",
+   "costado": false,
+   "extra": false,
+   "u0": 5954.5,
+   "z0": 71.5
+  },
+  {
+   "id": "R1",
+   "nombre": "Cajón",
+   "alto": 137,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "amber",
+   "costado": false,
+   "extra": false,
+   "u0": 6554.5,
+   "z0": 741.5
+  },
+  {
+   "id": "R2",
+   "nombre": "Cacerolero superior",
+   "alto": 247,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "amber",
+   "costado": false,
+   "extra": false,
+   "u0": 6554.5,
+   "z0": 491.5
+  },
+  {
+   "id": "R3",
+   "nombre": "Cacerolero inferior",
+   "alto": 387,
+   "ancho": 597,
+   "grosor": 20,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "B3CG.60.84",
+   "continuacion": true,
+   "color": "amber",
+   "costado": false,
+   "extra": false,
+   "u0": 6554.5,
+   "z0": 71.5
+  },
+  {
+   "id": "S",
+   "nombre": "Costado de sobreponer",
+   "alto": 900,
+   "ancho": 481,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 7153,
+   "z0": 10
+  },
+  {
+   "id": "T",
+   "nombre": "Costado de sobreponer",
+   "alto": 900,
+   "ancho": 1838,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 7432,
+   "z0": 10
+  },
+  {
+   "id": "U",
+   "nombre": "Puerta",
+   "alto": 890,
+   "ancho": 300,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 0,
+   "z0": 1450
+  },
+  {
+   "id": "V",
+   "nombre": "Costado de sobreponer",
+   "alto": 890,
+   "ancho": 353,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "CFS35.90",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 560,
+   "z0": 1450
+  },
+  {
+   "id": "W",
+   "nombre": "Puerta",
+   "alto": 887,
+   "ancho": 547,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "A90.1P60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 580.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "X",
+   "nombre": "Puerta",
+   "alto": 887,
+   "ancho": 547,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "A90.1P60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1130.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "Y",
+   "nombre": "Puerta",
+   "alto": 887,
+   "ancho": 547,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "A90.1P60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1680.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "Z",
+   "nombre": "Puerta",
+   "alto": 887,
+   "ancho": 572,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2230.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "AA",
+   "nombre": "Puerta",
+   "alto": 887,
+   "ancho": 572,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2805.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "AB",
+   "nombre": "Regleta",
+   "alto": 877,
+   "ancho": 147,
+   "grosor": 19,
+   "acabado": "161-PERLA",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3380.5,
+   "z0": 1451.5
+  },
+  {
+   "id": "AC",
+   "nombre": "Puerta",
+   "alto": 457,
+   "ancho": 597,
+   "grosor": 19,
+   "acabado": "CASTANO ZENZERO IN02",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4408,
+   "z0": 1881.5
+  }
+ ],
+ "tramos": [
+  [
+   "A",
+   [
+    [
+     "no",
+     "A"
+    ]
+   ]
+  ],
+  [
+   "B",
+   [
+    [
+     "no",
+     "B"
+    ]
+   ]
+  ],
+  [
+   "C",
+   [
+    [
+     "no",
+     "C"
+    ]
+   ]
+  ],
+  [
+   "D",
+   [
+    [
+     "no",
+     "D"
+    ]
+   ]
+  ],
+  [
+   "E",
+   [
+    [
+     "continúa",
+     "E1,E2,E3"
+    ]
+   ]
+  ],
+  [
+   "F",
+   [
+    [
+     "continúa",
+     "F1,F2,F3"
+    ]
+   ]
+  ],
+  [
+   "G",
+   [
+    [
+     "no",
+     "G"
+    ]
+   ]
+  ],
+  [
+   "J",
+   [
+    [
+     "no",
+     "J"
+    ]
+   ]
+  ],
+  [
+   "K",
+   [
+    [
+     "no",
+     "K1"
+    ],
+    [
+     "continúa",
+     "K2,K3,K4"
+    ]
+   ]
+  ],
+  [
+   "M",
+   [
+    [
+     "no",
+     "M"
+    ]
+   ]
+  ],
+  [
+   "N",
+   [
+    [
+     "no",
+     "N"
+    ]
+   ]
+  ],
+  [
+   "P",
+   [
+    [
+     "continúa",
+     "P1,P2,P3"
+    ]
+   ]
+  ],
+  [
+   "Q",
+   [
+    [
+     "continúa",
+     "Q1,Q2,Q3"
+    ]
+   ]
+  ],
+  [
+   "R",
+   [
+    [
+     "continúa",
+     "R1,R2,R3"
+    ]
+   ]
+  ],
+  [
+   "S",
+   [
+    [
+     "no",
+     "S"
+    ]
+   ]
+  ],
+  [
+   "T",
+   [
+    [
+     "no",
+     "T"
+    ]
+   ]
+  ],
+  [
+   "U",
+   [
+    [
+     "no",
+     "U"
+    ]
+   ]
+  ],
+  [
+   "V",
+   [
+    [
+     "no",
+     "V"
+    ]
+   ]
+  ],
+  [
+   "W",
+   [
+    [
+     "no",
+     "W"
+    ]
+   ]
+  ],
+  [
+   "X",
+   [
+    [
+     "no",
+     "X"
+    ]
+   ]
+  ],
+  [
+   "Y",
+   [
+    [
+     "no",
+     "Y"
+    ]
+   ]
+  ],
+  [
+   "Z",
+   [
+    [
+     "no",
+     "Z"
+    ]
+   ]
+  ],
+  [
+   "AA",
+   [
+    [
+     "no",
+     "AA"
+    ]
+   ]
+  ],
+  [
+   "AB",
+   [
+    [
+     "no",
+     "AB"
+    ]
+   ]
+  ],
+  [
+   "AC",
+   [
+    [
+     "no",
+     "AC"
+    ]
+   ]
+  ]
+ ]
+}
