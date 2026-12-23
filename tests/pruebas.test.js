@@ -110,3 +110,11 @@ test("Informe HTML: una fila por pieza, sin valores vacíos y sin texto sin esca
   assert.ok(!pagina.includes("<script>x</script>"));
   assert.ok(pagina.startsWith("<!DOCTYPE html>"));
 });
+
+test("Página desde un informe ya mostrado (edición a mano): autónoma y con el texto tal cual", () => {
+  const html = INF.paginaDesdeSeccion('<section class="informe"><p>Cambio a mano</p></section>', "Pedido <x>");
+  assert.ok(html.startsWith("<!DOCTYPE html>"));
+  assert.ok(html.includes("<p>Cambio a mano</p>"));
+  assert.ok(html.includes("Pedido &lt;x&gt;"));
+  assert.ok(html.includes(".informe .croq"));
+});

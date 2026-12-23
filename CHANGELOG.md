@@ -1,5 +1,17 @@
 # Historial de cambios
 
+## [1.1.0] - 2026-12-23
+### Añadido
+- **Botón Editar:** antes de imprimir o descargar se pueden cambiar a mano los datos del informe.
+  - Se puede cambiar cualquier celda de la tabla, los datos de la cabecera y la nota.
+  - Se pueden quitar filas con ×; si la fila llevaba el dibujo del mueble, el dibujo pasa a la siguiente.
+  - Se pueden añadir filas nuevas.
+  - El croquis y los dibujos no cambian.
+- **Imprimir y descargar** usan el informe con los cambios.
+- **Deshacer cambios:** vuelve el informe de la pestaña abierta a como salió del JSON.
+- **Pestañas:** las editadas muestran "· editado".
+- **Avisos:** la web avisa antes de cerrarla o de abrir otro JSON si hay cambios sin guardar.
+
 ## [1.0.0] - 2026-12-23
 ### Añadido
 - Web estática del informe **Pedido frentes**, para GitHub Pages. El cálculo y el dibujo se hacen en el navegador, sin servidor y sin dependencias.

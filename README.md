@@ -22,8 +22,9 @@ Web para generar el informe **Pedido frentes** a partir del JSON de proyecto que
 ## Uso
 1. Abre la web y arrastra el **JSON de proyecto** de Coohom (no el del applet), o pulsa para elegirlo.
 2. Si hay varios acabados, cada informe sale en su pestaña.
-3. **Imprimir o guardar PDF** imprime el informe de la pestaña abierta; en el diálogo del navegador elige "Guardar como PDF".
-4. **Descargar HTML** guarda el informe como una página autónoma. **Descargar todos** guarda uno por acabado.
+3. **Editar** (opcional) deja cambiar a mano cualquier dato de la tabla o de la cabecera, quitar filas con × y añadir filas nuevas. El croquis y los dibujos no cambian. **Deshacer cambios** vuelve el informe a como salió del JSON.
+4. **Imprimir o guardar PDF** imprime el informe de la pestaña abierta, con los cambios; en el diálogo del navegador elige "Guardar como PDF".
+5. **Descargar HTML** guarda el informe, con los cambios, como una página autónoma. **Descargar todos** guarda uno por acabado.
 
 Para probarla sin publicarla, abre `index.html` con doble clic: funciona igual.
 

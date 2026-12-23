@@ -292,7 +292,19 @@ ${tabla(D, acabado, conDibujo)}
 </head><body><div class="wrap">${informe(D, acabado, Object.assign({}, opciones, { logo: "data:image/png;base64," + PF.LOGO }))}</div></body></html>`;
   }
 
-  const api = { informe, paginaInforme, croquis, tabla, ESTILO_INFORME, fmt, fechaHoy };
+  // Página autónoma a partir del HTML de un informe ya mostrado (por ejemplo, después de editarlo)
+  function paginaDesdeSeccion(seccionHTML, titulo) {
+    return `<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(titulo)}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#fff}.wrap{max-width:900px;margin:0 auto;padding:24px 20px 48px}
+@page{size:A4;margin:12mm}@media print{html{zoom:.85}.wrap{max-width:none;padding:0}}${ESTILO_INFORME}</style>
+</head><body><div class="wrap">${seccionHTML}</div></body></html>`;
+  }
+
+  const api = { informe, paginaInforme, paginaDesdeSeccion, croquis, tabla, ESTILO_INFORME, fmt, fechaHoy };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   global.PedidoFrentes = Object.assign(global.PedidoFrentes || {}, api);
 })(typeof window !== "undefined" ? window : globalThis);

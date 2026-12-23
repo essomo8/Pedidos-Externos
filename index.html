@@ -40,9 +40,17 @@
     </div>
     <div id="pestanas" class="pestanas" role="tablist" aria-label="Informes por acabado"></div>
     <div class="acciones">
+      <button type="button" id="editar" class="boton sec" aria-pressed="false">Editar</button>
       <button type="button" id="imprimir" class="boton">Imprimir o guardar PDF</button>
       <button type="button" id="descargar" class="boton sec">Descargar HTML</button>
       <button type="button" id="descargar-todos" class="boton sec" hidden>Descargar todos</button>
+    </div>
+    <div id="barra-edicion" class="barra-edicion" hidden>
+      <span>Pulsa en cualquier dato de la tabla o de la cabecera para cambiarlo. Con <b>×</b> quitas una fila. El croquis y los dibujos no cambian.</span>
+      <span class="botones-edicion">
+        <button type="button" id="anadir" class="boton sec">Añadir fila</button>
+        <button type="button" id="restaurar" class="boton sec" disabled>Deshacer cambios</button>
+      </span>
     </div>
     <div id="informes"></div>
   </section>

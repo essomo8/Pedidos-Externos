@@ -344,7 +344,7 @@
     return [...cuenta.keys()].sort((a, b) => (cuenta.get(b)[0] - cuenta.get(a)[0]) || (cuenta.get(b)[1] - cuenta.get(a)[1]));
   }
 
-  const api = { calcular, acabados, esMadera, texto, numero, LETRAS, MADERAS, version: "1.0.0" };
+  const api = { calcular, acabados, esMadera, texto, numero, LETRAS, MADERAS, version: "1.1.0" };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   global.PedidoFrentes = Object.assign(global.PedidoFrentes || {}, api);
 })(typeof window !== "undefined" ? window : globalThis);
