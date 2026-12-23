@@ -10,15 +10,21 @@
 
   const LETRAS = "ABCDEFGJKMNPQRSTUVWXYZ";
   const COLORES = ["teal", "purple", "coral", "blue", "pink", "amber", "green", "red"];
-  const GENERICOS = new Set(["lamina", "panel", "completa"]);
+  const GENERICOS = new Set(["lamina", "panel", "completa", "natura"]);
+  const REGLETA_ANCHO = 147;    // mm: se piden siempre a esta medida y las corta el montador
+  // nombres de modelo (modelProductNumber de la puerta) y categorías de Coohom que no son un modelo
+  const MODELOS = { LAMINA: "Lámina", NATURA: "Natura", LACA: "Laca", ANT: "ANT" };
+  const NO_MODELO = /^(regletas|costados|decorativos|accesorios|complementos|integraciones|legrabox|forrado|vitrina.*)$|[^\x00-\x7F]/i;
+  // lo que no es tablero o no se pide con los frentes, aunque lleve el mismo acabado
+  const NO_DESPIECE = /tirador|pesta|z[oó]calo|moldura|toekick|encimera|countertop|tablero de mesa|side table|forrado|esterilla|bandeja|cubertero|gola|patas?\b|legrabox|costilla|base cajon|base drawer|cajon_|minidrawer|perfil|bisagra|campana ti|virgola|flat panel\b.*metal/i;
   // Acabados de madera (con veta). Coohom no trae ningún dato que lo diga: se decide por el nombre.
   const MADERAS = ["NOGAL", "ROBLE", "CASTAÑO", "CASTANO", "FRESNO", "OLMO", "PINO", "CEREZO", "HAYA", "TECA",
-    "WENGUE", "WENGE", "MADERA", "ARCE", "ABEDUL", "ACACIA", "IROKO", "SAPELLY", "ZEBRANO", "CHOPO"];
+    "WENGUE", "WENGE", "MADERA", "ARCE", "ABEDUL", "ACACIA", "IROKO", "SAPELLY", "ZEBRANO", "CHOPO", "LEÑO", "LENO"];
   const HUECO_MAX = 100;        // mm entre frentes seguidos para que la veta continúe (gola ≈ 33 mm)
   const TOL_PARED = 400;        // mm de diferencia en la línea de fondo para estar en la misma pared
   const SEPARACION_PAREDES = 260;
   const POSICIONES = { 2: ["superior", "inferior"], 3: ["superior", "central", "inferior"] };
-  const EXCLUIR = ["trasera", "dintel", "barra", "gola", "flat panel", "casco", "zócalo", "zocalo", "s/c", "sin ranura"];
+  const EXCLUIR = ["trasera", "dintel", "barra", "gola", "flat panel", "casco", "zócalo", "zocalo", "s/c", "sin ranura", "costilla"];
   const NO_FRENTE = ["zócalo", "zocalo", "moldura", "toekick", "encimera", "forrado", "esterilla", "balda", "bandeja", "cubertero"];
   const EJES = [[1, 0], [0, 1], [-1, 0], [0, -1]];
 
@@ -64,18 +70,36 @@
     t = t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
     return t.replace(/cajon/g, "cajón").replace(/Cajon/g, "Cajón");
   }
-  const esMadera = (acabado) => { const t = texto(acabado).toUpperCase(); return MADERAS.some((m) => t.includes(m)); };
+  const maderaPorNombre = (acabado) => { const t = texto(acabado).toUpperCase(); return MADERAS.some((m) => t.includes(m)); };
   const esCostado = (m) => { const n = String(m.modelName || "").toLowerCase(); return n.includes("sobreponer") && n.startsWith("cost"); };
+  const esTumbada = (m) => { const r = m.absRotation || {}; return Math.abs(Math.sin(numero(r.x))) > 0.5 || Math.abs(Math.sin(numero(r.y))) > 0.5; };
   const contiene = (t, lista) => lista.some((x) => t.includes(x));
+
+  // Coohom escribe algunas letras como entidades HTML ("Pesta&ntilde;a")
+  const ENT = { ntilde: "ñ", Ntilde: "Ñ", aacute: "á", eacute: "é", iacute: "í", oacute: "ó", uacute: "ú", Aacute: "Á", Eacute: "É",
+    Iacute: "Í", Oacute: "Ó", Uacute: "Ú", uuml: "ü", Uuml: "Ü", ordm: "º", ordf: "ª", amp: "&", quot: '"', deg: "°" };
+  const sinEntidades = (t) => String(t).replace(/&([A-Za-z]+);/g, (m, e) => (e in ENT ? ENT[e] : m));
+  // Puerta de vitrina (marco de aluminio y cristal): no es un frente; va al informe de vitrinas
+  const esVitrina = (n) => /^VITRINA\s*\d/i.test(String(n.modelProductNumber || "")) || /puerta vitrina/i.test(String(n.modelBrandGoodName || ""))
+    || /^vitrina\s*\d/i.test(String(n.modelBrandGoodName || ""));
 
   function fino(n) {
     const s = n.size || {};
     return numero(s.y, 99) <= 40 && numero(s.x) >= 10 && numero(s.z) >= 10;
   }
 
+  const producto = (n) => texto(n.modelProductNumber);
+  function modeloDe(nodos) {
+    for (const n of nodos) { const p = producto(n); if (p && !NO_MODELO.test(p)) return MODELOS[p.toUpperCase()] || bonito(p); }
+    return "";
+  }
+  // Regleta: producto de la categoría "regletas". En esa categoría hay también alguna puerta ancha, que no lo es.
+  const esRegleta = (m, ancho) => producto(m).toLowerCase() === "regletas" && ancho <= REGLETA_ANCHO + 3;
+
   // Tipo de panel: "puerta" (frente que abre), "fijo" (panel delantero del color del frente) o null
   function candidato(n, m, antiguo) {
     if (!fino(n) || !texto(n.textureName) || n.deleted === true) return null;
+    if (numero((n.size || {}).y) < 3) return null; // sin grosor (costillas de cajón y otras piezas de dibujo)
     if (antiguo) return tiene(n, "GRUPOVETA") && hijos(n).some((h) => tiene(h, "GRUPOVETA")) ? "puerta" : null;
     if (tiene(n, "doorType") || tiene(n, "VH")) return "puerta";
     const nombre = String(n.modelName || "").toLowerCase();
@@ -88,6 +112,7 @@
     let cands = [];
     (function bajar(n) {
       for (const k of hijos(n)) {
+        if (esVitrina(k)) continue;
         const tipo = k.absPosition ? candidato(k, m, antiguo) : null;
         if (tipo) cands.push([k, n, tipo]); else bajar(k);
       }
@@ -112,7 +137,10 @@
         nombre = nombre.replace(/\s+(superior|inferior|intermedi[ao])\b/gi, "").trim() || nombre;
         nombre = nombre.replace(/(-copy)+$/i, "");
       }
-      if (/^legrabox/i.test(nombre)) nombre = "Cajón";
+      if (/^(legrabox|drawer|caj[oó]n extra)/i.test(nombre)) nombre = "Cajón";
+      const regleta = esRegleta(m, Math.min(numero((k.size || {}).x), numero((k.size || {}).z)));
+      if (regleta) nombre = "Regleta";
+      nombre = nombre.replace(/^(cacerolero|caj[oó]n|gaveta|puerta)e?s\b/i, "$1");
       const medio = hijos(k).find((h) => tiene(h, "GRUPOVETA")) || k;
       let acabado = texto(k.textureName);
       if (!antiguo) { // una capa de las mismas medidas dentro (p. ej. "Frente" > "Laca Mate") da el acabado visible
@@ -127,7 +155,8 @@
       const p = k.absPosition, s = k.size || {};
       out.push({ _nodo: k, nombre, u: punto(p, d), w: redondear(numero(s.x)), h: redondear(numero(s.z)),
         t: redondear(numero(s.y), 1), z0: numero(p.z), tex: acabado,
-        vh: entero(tiene(medio, "VH") ? parametro(medio, "VH") : parametro(k, "VH")), vhc: texto(parametro(k, "VHC")) });
+        vh: entero(tiene(medio, "VH") ? parametro(medio, "VH") : parametro(k, "VH")), vhc: texto(parametro(k, "VHC")),
+        regleta, modelo: modeloDe([k, ...recorrer(k), padre]) });
     }
     return out;
   }
@@ -140,15 +169,44 @@
       for (const k of hijos(n)) {
         if (ya.has(k)) continue;
         if (contiene(String(k.modelName || "").toLowerCase(), EXCLUIR)) continue;
-        if (k.absPosition && fino(k) && acabados.has(texto(k.textureName)) && k.deleted !== true) {
+        // solo lo que se ve de frente; el resto de tableros va al despiece
+        if (k.absPosition && fino(k) && /regleta|frontal|frente|tirador|pesta/i.test(String(k.modelName || "")) && acabados.has(texto(k.textureName)) && k.deleted !== true) {
           const p = k.absPosition, s = k.size || {};
-          out.push({ _nodo: k, nombre: String(k.modelName || "Pieza").trim().replace(/\s*sola$/i, ""), u: punto(p, d),
+          const nom = sinEntidades(k.modelName || "Pieza").trim().replace(/\s*sola$/i, "");
+          out.push({ _nodo: k, nombre: /pestañ/i.test(nom) ? "Tirador pestaña" : nom, u: punto(p, d),
             w: redondear(numero(s.x)), h: redondear(numero(s.z)), t: redondear(numero(s.y), 1), z0: numero(p.z),
             tex: texto(k.textureName), vh: entero(parametro(k, "VH")), vhc: "", extra: true });
         } else bajar(k);
       }
     })(m);
     return out;
+  }
+
+  // Tableros del pedido que no son frentes: interiores vistos, baldas, decorativos… (uno por tablero de Coohom)
+  function tablerosDe(m, ya) {
+    const out = [];
+    (function bajar(n, padre) {
+      for (const k of hijos(n)) {
+        if (ya.has(k) || k.deleted === true || esVitrina(k) || NO_DESPIECE.test(sinEntidades(k.modelName || ""))) continue;
+        const tex = texto(k.textureName);
+        if (numero(k.modelTypeId) === 3 && tex && !hijos(k).length) {
+          const s = k.size || {}, d = [numero(s.x), numero(s.y), numero(s.z)].sort((a, b) => a - b);
+          if (d[0] >= 3 && d[0] <= 100 && d[1] >= 30) out.push({ nombre: nombreTablero(n, m), t: redondear(d[0], 1), ancho: redondear(d[1]),
+            h: redondear(d[2]), tex, modelo: modeloDe([n, padre || n]) });
+        } else bajar(k, n);
+      }
+    })(m, null);
+    return out;
+  }
+  function nombreTablero(n, m) {
+    const t = sinEntidades(n.modelName || "").replace(/(-copy)+$/i, "").trim(), b = t.toLowerCase();
+    if (/atamborada/.test(b)) return "Balda atamborada";
+    if (/trasera/.test(b)) return "Trasera";
+    if (/costado/.test(b) || (/panel vertical/.test(b) && producto(m).toLowerCase() === "decorativos")) return "Costado";
+    if (/balda/.test(b)) return "Balda";
+    if (/techo|tapa/.test(b)) return "Techo";
+    if (/^base\b/.test(b)) return "Base";
+    return bonito(t.replace(/\s*sola(-precio)?$/i, "") || "Tablero");
   }
 
   function nuevoMueble(m, i, k, dr, nr, fr) {
@@ -158,7 +216,9 @@
       w: numero(s.x), z0: numero(p.z), ztop: numero(p.z) + numero(s.z), fr };
   }
 
-  function calcular(datos, nombreArchivo) {
+  // opciones.materiales: acabados que se piden (si falta, los propuestos). opciones.madera: { acabado: true | false }, elegido a mano
+  function calcular(datos, nombreArchivo, opciones = {}) {
+    const esMadera = (a) => (opciones.madera && a in opciones.madera ? opciones.madera[a] : maderaPorNombre(a));
     if (!datos || !Array.isArray(datos.paramModel)) throw new Error("El JSON no es un JSON de proyecto de Coohom (no trae paramModel).");
     const nombre = (datos.designData || {}).designName || (datos.partnerOrder || {}).orderCode || nombreArchivo || "Pedido";
     const ms0 = datos.paramModel;
@@ -177,77 +237,106 @@
 
     if (!antiguo) {
       const acabadosFrente = new Set(muebles.flatMap((m) => m.fr.map((f) => f.tex)));
-      const ya = new Set(muebles.flatMap((m) => m.fr.map((f) => f._nodo)));
-      for (const m of muebles) m.fr = m.fr.concat(extrasDe(m._m, EJES[m.k], acabadosFrente, ya));
+      const yaF = new Set(muebles.flatMap((m) => m.fr.map((f) => f._nodo)));
+      for (const m of muebles) m.fr = m.fr.concat(extrasDe(m._m, EJES[m.k], acabadosFrente, yaF));
       const con = new Set(muebles.map((m) => m.i));
       ms0.forEach((m0, i) => {
         if (con.has(i) || esCostado(m0) || !m0.absPosition || !m0.size || m0.deleted === true) return;
         const [k, dr, nr] = orientacion(m0);
-        const ex = extrasDe(m0, dr, acabadosFrente, ya);
+        const ex = extrasDe(m0, dr, acabadosFrente, yaF);
         if (ex.length) muebles.push(nuevoMueble(m0, i, k, dr, nr, ex));
       });
     }
 
-    // Paredes: misma sala, mismo giro y misma línea de fondo
+    // Materiales que hay en el pedido y cuáles se piden
+    const ya = new Set(muebles.flatMap((m) => m.fr.map((f) => f._nodo)));
+    const cuentaMat = new Map();
+    const apunta = (tex, propuesto) => {
+      const c = cuentaMat.get(tex) || { nombre: tex, piezas: 0, propuesto: false };
+      c.piezas++; c.propuesto = c.propuesto || propuesto; cuentaMat.set(tex, c);
+    };
+    for (const m of muebles) for (const f of m.fr) apunta(f.tex, true);
+    for (const [, m] of costados) apunta(texto(m.textureName), true);
+    const tableros = new Map(); // índice de mueble → tableros
+    ms0.forEach((m, i) => {
+      if (!m.absPosition || !m.size || m.deleted === true || esCostado(m) || esVitrina(m) || NO_DESPIECE.test(sinEntidades(m.modelName || ""))) return;
+      const ts = tablerosDe(m, ya);
+      if (ts.length) tableros.set(i, ts);
+      for (const t of ts) apunta(t.tex, Boolean(t.modelo));
+    });
+    const pedidos = new Set(opciones.materiales || [...cuentaMat.values()].filter((c) => c.propuesto).map((c) => c.nombre));
+    const materiales = [...cuentaMat.values()].map((c) => ({ nombre: c.nombre, piezas: c.piezas, propuesto: c.propuesto, pedido: pedidos.has(c.nombre), madera: esMadera(c.nombre) }))
+      .sort((a, b) => b.propuesto - a.propuesto || b.piezas - a.piezas || a.nombre.localeCompare(b.nombre, "es")); // orden fijo: no cambia al marcar
+    for (const m of muebles) m.fr = m.fr.filter((f) => pedidos.has(f.tex));
+    muebles = muebles.filter((m) => m.fr.length);
+    for (const [i, ts] of [...tableros]) {
+      const t2 = ts.filter((t) => pedidos.has(t.tex));
+      if (!t2.length) { tableros.delete(i); continue; }
+      tableros.set(i, t2);
+      if (muebles.some((m) => m.i === i)) continue;
+      // mueble sin frentes (decorativo, balda suelta, casco visto): en el croquis va como una caja con su letra
+      const m = ms0[i], [k, dr, nr] = orientacion(m), s = m.size;
+      const f = { nombre: String(m.modelName), u: punto(m.absPosition, dr), w: redondear(numero(s.x)), h: redondear(numero(s.z)), t: 0,
+        z0: numero(m.absPosition.z), tex: t2[0].tex, texs: [...new Set(t2.map((t) => t.tex))], vh: 0, vhc: "", extra: true, caja: true, modelo: "" };
+      muebles.push(nuevoMueble(m, i, k, dr, nr, [f]));
+    }
+
+    // Paredes: misma sala, mismo giro y misma línea de fondo. Solo las forman los muebles con frentes
     const paredes = [];
-    for (const m of muebles) {
+    const aPared = (m) => {
       const w = paredes.find((x) => x.sala === m.sala && x.k === m.k && Math.abs(x.linea - m.linea) < TOL_PARED);
       if (w) w.ms.push(m); else paredes.push({ sala: m.sala, k: m.k, linea: m.linea, ms: [m] });
-    }
-
-    // Costados de sobreponer: en la pared del mueble más cercano (en planta y en altura)
-    const centroMueble = (m0, dw, nw) => {
-      const p = m0._m.absPosition, s0 = m0._m.size;
-      const px = numero(p.x), py = numero(p.y), a = numero(s0.x), b = numero(s0.y);
-      return [px + 0.5 * a * dw[0] - 0.5 * b * nw[0], py + 0.5 * a * dw[1] - 0.5 * b * nw[1], numero(p.z) + 0.5 * numero(s0.z)];
     };
+    const conFrente = (m) => m.fr.some((f) => !f.extra && !f.costado);
+    muebles.filter(conFrente).forEach(aPared);
+
+    // Caja real de una pieza en la sala (tal como está colocada, también si está tumbada)
+    const cajaDe = (m) => {
+      const bb = m.absBoundingBox;
+      if (bb && bb.min && bb.max) return { x: [numero(bb.min.x), numero(bb.max.x)], y: [numero(bb.min.y), numero(bb.max.y)], z: [numero(bb.min.z), numero(bb.max.z)] };
+      const p = m.absPosition, s = m.size, [, d, n] = orientacion(m);
+      const px = numero(p.x), py = numero(p.y), pz = numero(p.z), a = numero(s.x), b = numero(s.y);
+      const ord = (u, v) => [Math.min(u, v), Math.max(u, v)];
+      return { x: ord(px, px + a * d[0] - b * n[0]), y: ord(py, py + a * d[1] - b * n[1]), z: [pz, pz + numero(s.z)] };
+    };
+    // Costados, tapas, tiradores, decorativos y baldas sueltas: se dibujan en la pared con frentes más cercana,
+    // en su sitio y vistos desde ella. No se desdoblan ni abren una pared nueva.
+    const sueltos = muebles.filter((m) => !conFrente(m));
     for (const [i, m] of costados) {
-      const [, dc, nc] = orientacion(m);
-      const p = m.absPosition, s0 = m.size;
-      const px = numero(p.x), py = numero(p.y);
-      const t = numero(s0.x), fondo = numero(s0.y), alto = numero(s0.z);
-      const cx = px + 0.5 * t * dc[0] - 0.5 * fondo * nc[0], cy = py + 0.5 * t * dc[1] - 0.5 * fondo * nc[1];
+      if (!pedidos.has(texto(m.textureName))) continue;
+      const [k, dr, nr] = orientacion(m), s = m.size;
+      const c = nuevoMueble(m, i, k, dr, nr, [{ nombre: esTumbada(m) ? "Tapa" : "Costado", modelo: "", u: 0, w: 0, ancho: redondear(numero(s.y)),
+        h: redondear(numero(s.z)), t: redondear(numero(s.x), 1), z0: 0, tex: texto(m.textureName), vh: 0, vhc: "", costado: true }]);
+      muebles.push(c); sueltos.push(c);
+    }
+    const basePared = paredes.map((w) => [w, w.ms.map((m) => cajaDe(m._m))]);
+    const separa = (a, b) => Math.max(0, a[0] - b[1], b[0] - a[1]);
+    for (const m of sueltos) {
+      const c = cajaDe(m._m), centro = (q) => (q[0] + q[1]) / 2;
       let mejor = null;
-      for (const w of paredes) {
-        const dw = EJES[w.k], nw = [-dw[1], dw[0]];
-        if (w.sala !== String(m.roomId || "")) continue;
-        for (const m0 of w.ms) {
-          if (m0.costado) continue;
-          const c = centroMueble(m0, dw, nw);
-          const dist = Math.hypot(cx - c[0], cy - c[1], numero(p.z) + alto / 2 - c[2]);
-          if (mejor === null || dist < mejor[0]) mejor = [dist, w, dw, nw];
+      for (const [w, cajas] of basePared) {
+        if (w.sala !== m.sala) continue;
+        for (const q of cajas) {
+          const hueco = Math.hypot(separa(c.x, q.x), separa(c.y, q.y), separa(c.z, q.z));
+          const dist = hueco * 10 + Math.hypot(centro(c.x) - centro(q.x), centro(c.y) - centro(q.y), centro(c.z) - centro(q.z)) / 10;
+          if (!mejor || dist < mejor[0]) mejor = [dist, w];
         }
       }
-      if (!mejor) continue;
-      let [, w, dw] = mejor;
-      const deCanto = Math.abs(dc[0] * dw[0] + dc[1] * dw[1]) > 0.5;
-      const ext = deCanto ? [px + t * dc[0], py + t * dc[1]] : [px - fondo * nc[0], py - fondo * nc[1]];
-      const ua = px * dw[0] + py * dw[1], ub = ext[0] * dw[0] + ext[1] * dw[1];
-      let u0c = Math.min(ua, ub), u1c = Math.max(ua, ub);
-      const fr = [{ nombre: "Costado de sobreponer", u: u0c, w: redondear(u1c - u0c), ancho: redondear(fondo), h: redondear(alto),
-        t: redondear(t, 1), z0: numero(p.z), tex: texto(m.textureName), vh: 0, vhc: "", costado: true }];
-      const z0c = numero(p.z);
-      // panel de cara tapado en más de la mitad por muebles (trasera vista de una península): pared propia
-      let tapada = 0;
-      for (const x of w.ms) if (!x.costado)
-        tapada += Math.max(0, Math.min(u1c, x.u + x.w) - Math.max(u0c, x.u)) * Math.max(0, Math.min(z0c + alto, x.ztop) - Math.max(z0c, x.z0));
-      if (!deCanto && tapada > 0.5 * (u1c - u0c) * alto) {
-        let w2 = paredes.find((x) => x.traseraDe === w);
-        if (!w2) { w2 = { sala: w.sala, k: (w.k + 2) % 4, linea: -w.linea, ms: [], traseraDe: w }; paredes.push(w2); }
-        [u0c, u1c] = [-u1c, -u0c];
-        fr[0].u = u0c;
-        w = w2;
+      let w = mejor && mejor[1];
+      if (!w) { w = { sala: m.sala, k: m.k, linea: m.linea, ms: [] }; paredes.push(w); basePared.push([w, [c]]); }
+      const d = EJES[w.k], e = d[0] ? c.x.map((v) => v * d[0]) : c.y.map((v) => v * d[1]);
+      m.k = w.k; m.linea = w.linea; m.u = Math.min(...e); m.w = Math.abs(e[1] - e[0]); m.z0 = c.z[0]; m.ztop = c.z[1]; m.suelto = true;
+      for (const f of m.fr) {
+        if (f.ancho === undefined) f.ancho = f.w;
+        f.u = m.u; f.w = redondear(m.w); f.z0 = m.z0; f.hc = redondear(m.ztop - m.z0);
       }
-      const c = { i, nombre: String(m.modelName), ref: texto(m.modelNumber || m.modelBrandGoodCode), inst: texto(m.installationCode),
-        k: w.k, sala: w.sala, linea: w.linea, u: u0c, w: u1c - u0c, z0: z0c, ztop: z0c + alto, fr, costado: true };
-      muebles.push(c);
-      w.ms.push(c);
+      w.ms.push(m);
     }
 
-    // Orden de paredes: 90°, 0°, -90°, 180° (se recorre la cocina girando a la derecha); las traseras al final
+    // Orden de paredes: 90°, 0°, -90°, 180° (se recorre la cocina girando a la derecha)
     const og = { 1: 0, 0: 1, 3: 2, 2: 3 };
     paredes.sort((a, b) => (a.sala < b.sala ? -1 : a.sala > b.sala ? 1 : 0)
-      || (("traseraDe" in a) - ("traseraDe" in b)) || og[a.k] - og[b.k] || a.linea - b.linea);
+      || og[a.k] - og[b.k] || a.linea - b.linea);
     let cur = 0;
     const rangos = [];
     paredes.forEach((w, n) => {
@@ -263,7 +352,7 @@
 
     // Muebles apoyados uno sobre otro (forman una pila)
     for (const a of muebles) for (const b of muebles) {
-      if (a === b || a.pared !== b.pared || a.costado || b.costado) continue;
+      if (a === b || a.pared !== b.pared || a.suelto || b.suelto) continue;
       if (Math.min(a.u + a.w, b.u + b.w) - Math.max(a.u, b.u) > 1 && b.z0 - a.ztop >= -80 && b.z0 - a.ztop <= 15) b.sobre = a;
     }
     const raiz = (m) => { const vistos = new Set(); while (m.sobre && !vistos.has(m)) { vistos.add(m); m = m.sobre; } return m.i; };
@@ -299,11 +388,16 @@
         if (noms.filter((x) => x === f.nombre).length > 1) {
           const ig = c.filter((x) => x.nombre === f.nombre), pt = POSICIONES[ig.length];
           const base = bonito(f.nombre.split(/\s+/)[0]);
-          nom = pt ? `${base} ${pt[ig.indexOf(f)]}` : `${base} ${ig.indexOf(f) + 1}`;
+          // dos puertas a la misma altura, una al lado de la otra: izquierda y derecha
+          const alLado = ig.length === 2 && Math.abs(ig[0].z0 - ig[1].z0) < 50 && Math.abs(ig[0].u0 - ig[1].u0) > 50;
+          if (alLado) nom = `${base} ${f.u0 === Math.min(ig[0].u0, ig[1].u0) ? "izquierda" : "derecha"}`;
+          else nom = pt ? `${base} ${pt[ig.indexOf(f)]}` : `${base} ${ig.indexOf(f) + 1}`;
         } else nom = bonito(f.nombre);
-        return { id: L + (multi ? String(j + 1) : ""), name: nom, u0: f.u0, u1: f.u1, z0: f.z0, z1: f.z0 + f.h, w: f.w,
-          ancho: f.ancho !== undefined ? f.ancho : f.w, h: f.h, t: f.t, tex: f.tex, costado: Boolean(f.costado),
-          extra: Boolean(f.extra), upper: f.upper, ref: f.mueble.ref, mueble: f.mueble.nombre, mi: f.mueble.i, inst: f.mueble.inst };
+        return { id: L + (multi ? String(j + 1) : ""), name: sinEntidades(nom), u0: f.u0, u1: f.u1, z0: f.z0, z1: f.z0 + (f.hc !== undefined ? f.hc : f.h), w: f.w,
+          ancho: f.regleta && f.w <= f.h ? REGLETA_ANCHO : f.ancho !== undefined ? f.ancho : f.w, h: f.h, t: f.t, tex: f.tex, costado: Boolean(f.costado),
+          altoPieza: f.regleta && f.w > f.h ? REGLETA_ANCHO : f.h, modelo: f.modelo || "", regleta: Boolean(f.regleta),
+          caja: Boolean(f.caja), texs: f.texs || [f.tex],
+          suelta: Boolean(f.mueble.suelto), extra: Boolean(f.extra), upper: f.upper, ref: f.mueble.ref, mueble: f.mueble.nombre, mi: f.mueble.i, inst: f.mueble.inst };
       });
       // La veta solo continúa entre frentes pegados (y del mismo acabado)
       const tramos = [];
@@ -330,21 +424,40 @@
       for (const p of piezas) p.madera = esMadera(p.tex);
       grupos.push({ letter: L, k: color, cont: lista.some((t) => t.cont), pieces: piezas, tramos: lista, madera });
     });
-    return { order: nombre, veta, formato: antiguo ? "antiguo" : "nuevo", nfrentes: F.length, nmuebles: muebles.length,
+    // Despiece: cada tablero lleva la letra de su mueble (D1, D2… si no tiene frentes; "C int. 1" si es el interior visto de C)
+    const despiece = [];
+    const letraDe = new Map();
+    for (const g of grupos) for (const p of g.pieces) if (!letraDe.has(p.mi)) letraDe.set(p.mi, { id: g.letter, caja: p.caja });
+    for (const [i, ts] of tableros) {
+      const L = letraDe.get(i), m = muebles.find((x) => x.i === i);
+      if (!L) continue;
+      const rep = new Map();
+      ts.forEach((t, j) => {
+        const n = (rep.get(t.nombre) || 0) + 1; rep.set(t.nombre, n);
+        const id = !L.caja ? `${L.id} int. ${j + 1}` : ts.length > 1 ? L.id + (j + 1) : L.id;
+        despiece.push(Object.assign({}, t, { id, name: t.nombre, altoPieza: t.h, madera: esMadera(t.tex), mi: i, ref: m.ref, mueble: m.nombre, inst: m.inst }));
+      });
+      for (const [nom, n] of rep) if (n > 1) despiece.filter((d) => d.mi === i && d.nombre === nom).forEach((d, j) => { d.name = `${nom} ${j + 1}`; });
+    }
+    const nfrentes = F.filter((f) => !f.caja).length;
+    return { materiales, despiece, npiezas: nfrentes + despiece.length, order: nombre, veta, formato: antiguo ? "antiguo" : "nuevo", nfrentes, nmuebles: muebles.length,
       walls: rangos.map(([a, b], i) => ({ n: i + 1, u0: a, u1: b })), groups: grupos };
   }
+
+  // Todas las piezas que se piden: frentes, costados, regletas y tableros del despiece (las cajas del croquis no son piezas)
+  const piezas = (D) => D.groups.flatMap((g) => g.pieces.filter((p) => !p.caja)).concat(D.despiece);
 
   // Acabados de frente del pedido: primero los de madera y después por número de piezas
   function acabados(D) {
     const cuenta = new Map();
-    for (const g of D.groups) for (const p of g.pieces) {
+    for (const p of piezas(D)) {
       if (!cuenta.has(p.tex)) cuenta.set(p.tex, [p.madera, 0]);
       cuenta.get(p.tex)[1]++;
     }
     return [...cuenta.keys()].sort((a, b) => (cuenta.get(b)[0] - cuenta.get(a)[0]) || (cuenta.get(b)[1] - cuenta.get(a)[1]));
   }
 
-  const api = { calcular, acabados, esMadera, texto, numero, LETRAS, MADERAS, version: "1.1.0" };
+  const api = { calcular, acabados, piezas, esMadera: maderaPorNombre, texto, numero, LETRAS, MADERAS, REGLETA_ANCHO, version: "1.4.1" };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   global.PedidoFrentes = Object.assign(global.PedidoFrentes || {}, api);
 })(typeof window !== "undefined" ? window : globalThis);

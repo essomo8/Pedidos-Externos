@@ -1,0 +1,521 @@
+{
+ "order": "COOHOM NUEVO 3",
+ "veta": "V",
+ "formato": "nuevo",
+ "nfrentes": 22,
+ "npiezas": 22,
+ "nmuebles": 15,
+ "walls": [
+  [
+   1,
+   0,
+   1530
+  ],
+  [
+   2,
+   1790,
+   6939
+  ]
+ ],
+ "piezas": [
+  {
+   "id": "A",
+   "nombre": "Tapa",
+   "alto": 1530,
+   "ancho": 453,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 0,
+   "z0": 910
+  },
+  {
+   "id": "B",
+   "nombre": "Costado",
+   "alto": 905,
+   "ancho": 453,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 3,
+   "z0": 5
+  },
+  {
+   "id": "C",
+   "nombre": "Puerta",
+   "alto": 877,
+   "ancho": 447,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B1P45.84",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 16.5,
+   "z0": 31.5
+  },
+  {
+   "id": "D1",
+   "nombre": "Cajón",
+   "alto": 147,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B3C60.84",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 466.5,
+   "z0": 761.5
+  },
+  {
+   "id": "D2",
+   "nombre": "Cacerolero superior",
+   "alto": 267,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B3C60.84",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 466.5,
+   "z0": 491.5
+  },
+  {
+   "id": "D3",
+   "nombre": "Cacerolero inferior",
+   "alto": 457,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B3C60.84",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 466.5,
+   "z0": 31.5
+  },
+  {
+   "id": "E",
+   "nombre": "Puerta",
+   "alto": 877,
+   "ancho": 447,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B1P45.84",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1066.5,
+   "z0": 31.5
+  },
+  {
+   "id": "F",
+   "nombre": "Costado",
+   "alto": 905,
+   "ancho": 453,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 1515,
+   "z0": 5
+  },
+  {
+   "id": "G",
+   "nombre": "Tapa",
+   "alto": 1230,
+   "ancho": 453,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 1790,
+   "z0": 610
+  },
+  {
+   "id": "J",
+   "nombre": "Costado",
+   "alto": 605,
+   "ancho": 453,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 1790,
+   "z0": 5
+  },
+  {
+   "id": "K",
+   "nombre": "Puerta",
+   "alto": 577,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B1P60.84",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1803.5,
+   "z0": 31.5
+  },
+  {
+   "id": "M1",
+   "nombre": "Cajón superior",
+   "alto": 127,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2403.5,
+   "z0": 491.5
+  },
+  {
+   "id": "M2",
+   "nombre": "Cajón inferior",
+   "alto": 447,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2403.5,
+   "z0": 31.5
+  },
+  {
+   "id": "N",
+   "nombre": "Costado",
+   "alto": 605,
+   "ancho": 453,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 3002,
+   "z0": 5
+  },
+  {
+   "id": "P",
+   "nombre": "Costado",
+   "alto": 2325,
+   "ancho": 458,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 5715,
+   "z0": 5
+  },
+  {
+   "id": "Q1",
+   "nombre": "Cacerolero 1",
+   "alto": 207,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B4C60.84",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 5728.5,
+   "z0": 701.5
+  },
+  {
+   "id": "Q2",
+   "nombre": "Cacerolero 2",
+   "alto": 207,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B4C60.84",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 5728.5,
+   "z0": 491.5
+  },
+  {
+   "id": "Q3",
+   "nombre": "Cacerolero 3",
+   "alto": 207,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B4C60.84",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 5728.5,
+   "z0": 281.5
+  },
+  {
+   "id": "Q4",
+   "nombre": "Cacerolero 4",
+   "alto": 247,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B4C60.84",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 5728.5,
+   "z0": 31.5
+  },
+  {
+   "id": "R",
+   "nombre": "Puerta",
+   "alto": 877,
+   "ancho": 297,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B2P80.84",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 6328.5,
+   "z0": 31.5
+  },
+  {
+   "id": "S",
+   "nombre": "Puerta",
+   "alto": 877,
+   "ancho": 297,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "301-LENO NATURAL",
+   "ref": "B2P80.84",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 6628.5,
+   "z0": 31.5
+  },
+  {
+   "id": "T",
+   "nombre": "Costado",
+   "alto": 2325,
+   "ancho": 398,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "301-LENO NATURAL",
+   "ref": "CSM2",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 6927,
+   "z0": 5
+  }
+ ],
+ "despiece": [],
+ "tramos": [
+  [
+   "A",
+   [
+    [
+     "no",
+     "A"
+    ]
+   ]
+  ],
+  [
+   "B",
+   [
+    [
+     "no",
+     "B"
+    ]
+   ]
+  ],
+  [
+   "C",
+   [
+    [
+     "no",
+     "C"
+    ]
+   ]
+  ],
+  [
+   "D",
+   [
+    [
+     "continúa",
+     "D1,D2,D3"
+    ]
+   ]
+  ],
+  [
+   "E",
+   [
+    [
+     "no",
+     "E"
+    ]
+   ]
+  ],
+  [
+   "F",
+   [
+    [
+     "no",
+     "F"
+    ]
+   ]
+  ],
+  [
+   "G",
+   [
+    [
+     "no",
+     "G"
+    ]
+   ]
+  ],
+  [
+   "J",
+   [
+    [
+     "no",
+     "J"
+    ]
+   ]
+  ],
+  [
+   "K",
+   [
+    [
+     "no",
+     "K"
+    ]
+   ]
+  ],
+  [
+   "M",
+   [
+    [
+     "continúa",
+     "M1,M2"
+    ]
+   ]
+  ],
+  [
+   "N",
+   [
+    [
+     "no",
+     "N"
+    ]
+   ]
+  ],
+  [
+   "P",
+   [
+    [
+     "no",
+     "P"
+    ]
+   ]
+  ],
+  [
+   "Q",
+   [
+    [
+     "continúa",
+     "Q1,Q2,Q3,Q4"
+    ]
+   ]
+  ],
+  [
+   "R",
+   [
+    [
+     "no",
+     "R"
+    ]
+   ]
+  ],
+  [
+   "S",
+   [
+    [
+     "no",
+     "S"
+    ]
+   ]
+  ],
+  [
+   "T",
+   [
+    [
+     "no",
+     "T"
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "order": "TEST 17 12",
+ "veta": "V",
+ "formato": "antiguo",
+ "nfrentes": 16,
+ "npiezas": 19,
+ "nmuebles": 13,
+ "walls": [
+  [
+   1,
+   0,
+   5951.2
+  ]
+ ],
+ "piezas": [
+  {
+   "id": "A1",
+   "nombre": "Frente cace superior",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 1704.2,
+   "z0": 490
+  },
+  {
+   "id": "A2",
+   "nombre": "Frente cace",
+   "alto": 477,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "teal",
+   "costado": false,
+   "extra": false,
+   "u0": 1704.2,
+   "z0": 10
+  },
+  {
+   "id": "B1",
+   "nombre": "Frente cajón",
+   "alto": 147,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2304.2,
+   "z0": 760
+  },
+  {
+   "id": "B2",
+   "nombre": "Frente semi",
+   "alto": 267,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2304.2,
+   "z0": 490
+  },
+  {
+   "id": "B3",
+   "nombre": "Frente cace",
+   "alto": 477,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "purple",
+   "costado": false,
+   "extra": false,
+   "u0": 2304.2,
+   "z0": 10
+  },
+  {
+   "id": "C",
+   "nombre": "Puerta izquierda",
+   "alto": 897,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2904.2,
+   "z0": 10
+  },
+  {
+   "id": "D1",
+   "nombre": "Frente cace superior",
+   "alto": 417,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3504.2,
+   "z0": 490
+  },
+  {
+   "id": "D2",
+   "nombre": "Frente cace",
+   "alto": 477,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": true,
+   "color": "coral",
+   "costado": false,
+   "extra": false,
+   "u0": 3504.2,
+   "z0": 10
+  },
+  {
+   "id": "E",
+   "nombre": "Puerta izquierda",
+   "alto": 897,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4104.2,
+   "z0": 10
+  },
+  {
+   "id": "F",
+   "nombre": "Puerta izquierda",
+   "alto": 2397,
+   "ancho": 647,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4704.2,
+   "z0": 110
+  },
+  {
+   "id": "G",
+   "nombre": "Puerta izquierda",
+   "alto": 2397,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 5354.2,
+   "z0": 110
+  },
+  {
+   "id": "J",
+   "nombre": "01. decorativo metálico simple 2.0",
+   "alto": 420,
+   "ancho": 600,
+   "grosor": 0,
+   "modelo": "",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 0,
+   "z0": 1450
+  },
+  {
+   "id": "K",
+   "nombre": "02. decorativo metálico doble 2.0",
+   "alto": 900,
+   "ancho": 900,
+   "grosor": 0,
+   "modelo": "",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 0,
+   "z0": 1450
+  },
+  {
+   "id": "M",
+   "nombre": "Puerta izquierda",
+   "alto": 997,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1704.2,
+   "z0": 1450
+  },
+  {
+   "id": "N",
+   "nombre": "Puerta izquierda",
+   "alto": 597,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2304.2,
+   "z0": 1850
+  },
+  {
+   "id": "P",
+   "nombre": "Puerta izquierda",
+   "alto": 997,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2904.2,
+   "z0": 1450
+  },
+  {
+   "id": "Q",
+   "nombre": "Puerta izquierda",
+   "alto": 997,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3504.2,
+   "z0": 1450
+  },
+  {
+   "id": "R",
+   "nombre": "Puerta derecha",
+   "alto": 997,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "168-NOGAL BLANQUEADO",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4104.2,
+   "z0": 1450
+  }
+ ],
+ "despiece": [
+  [
+   "J",
+   "Balda",
+   568,
+   318,
+   12,
+   "",
+   "168-NOGAL BLANQUEADO",
+   ""
+  ],
+  [
+   "K1",
+   "Balda 1",
+   868,
+   318,
+   12,
+   "",
+   "168-NOGAL BLANQUEADO",
+   ""
+  ],
+  [
+   "K2",
+   "Balda 2",
+   868,
+   318,
+   12,
+   "",
+   "168-NOGAL BLANQUEADO",
+   ""
+  ]
+ ],
+ "tramos": [
+  [
+   "A",
+   [
+    [
+     "continúa",
+     "A1,A2"
+    ]
+   ]
+  ],
+  [
+   "B",
+   [
+    [
+     "continúa",
+     "B1,B2,B3"
+    ]
+   ]
+  ],
+  [
+   "C",
+   [
+    [
+     "no",
+     "C"
+    ]
+   ]
+  ],
+  [
+   "D",
+   [
+    [
+     "continúa",
+     "D1,D2"
+    ]
+   ]
+  ],
+  [
+   "E",
+   [
+    [
+     "no",
+     "E"
+    ]
+   ]
+  ],
+  [
+   "F",
+   [
+    [
+     "no",
+     "F"
+    ]
+   ]
+  ],
+  [
+   "G",
+   [
+    [
+     "no",
+     "G"
+    ]
+   ]
+  ],
+  [
+   "J",
+   [
+    [
+     "no",
+     "J"
+    ]
+   ]
+  ],
+  [
+   "K",
+   [
+    [
+     "no",
+     "K"
+    ]
+   ]
+  ],
+  [
+   "M",
+   [
+    [
+     "no",
+     "M"
+    ]
+   ]
+  ],
+  [
+   "N",
+   [
+    [
+     "no",
+     "N"
+    ]
+   ]
+  ],
+  [
+   "P",
+   [
+    [
+     "no",
+     "P"
+    ]
+   ]
+  ],
+  [
+   "Q",
+   [
+    [
+     "no",
+     "Q"
+    ]
+   ]
+  ],
+  [
+   "R",
+   [
+    [
+     "no",
+     "R"
+    ]
+   ]
+  ]
+ ]
+}

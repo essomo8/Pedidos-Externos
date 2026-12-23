@@ -3,7 +3,8 @@
  "veta": "V",
  "formato": "nuevo",
  "nfrentes": 26,
- "nmuebles": 15,
+ "npiezas": 28,
+ "nmuebles": 17,
  "walls": [
   [
    1,
@@ -24,10 +25,11 @@
  "piezas": [
   {
    "id": "A",
-   "nombre": "Costado de sobreponer",
+   "nombre": "Costado",
    "alto": 1445,
    "ancho": 603,
    "grosor": 19,
+   "modelo": "",
    "acabado": "425-MENTA MATE",
    "ref": "CFS60.148",
    "continuacion": false,
@@ -43,6 +45,7 @@
    "alto": 40,
    "ancho": 600,
    "grosor": 18,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -58,6 +61,7 @@
    "alto": 147,
    "ancho": 597,
    "grosor": 18,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -73,6 +77,7 @@
    "alto": 237,
    "ancho": 597,
    "grosor": 18,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -88,6 +93,7 @@
    "alto": 387,
    "ancho": 597,
    "grosor": 18,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -101,8 +107,9 @@
    "id": "C",
    "nombre": "Regleta",
    "alto": 1442,
-   "ancho": 27,
+   "ancho": 147,
    "grosor": 18,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "RBZ90",
    "continuacion": false,
@@ -116,8 +123,9 @@
    "id": "D",
    "nombre": "Regleta",
    "alto": 887,
-   "ancho": 27,
+   "ancho": 147,
    "grosor": 18,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "RBZ90",
    "continuacion": false,
@@ -133,6 +141,7 @@
    "alto": 147,
    "ancho": 897,
    "grosor": 19,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "BPL3C90",
    "continuacion": false,
@@ -148,6 +157,7 @@
    "alto": 237,
    "ancho": 897,
    "grosor": 19,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "BPL3C90",
    "continuacion": false,
@@ -163,6 +173,7 @@
    "alto": 387,
    "ancho": 897,
    "grosor": 19,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "BPL3C90",
    "continuacion": false,
@@ -178,6 +189,7 @@
    "alto": 147,
    "ancho": 797,
    "grosor": 19,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "B3C80",
    "continuacion": false,
@@ -193,6 +205,7 @@
    "alto": 237,
    "ancho": 797,
    "grosor": 19,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "B3C80",
    "continuacion": false,
@@ -208,6 +221,7 @@
    "alto": 387,
    "ancho": 797,
    "grosor": 19,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "B3C80",
    "continuacion": false,
@@ -223,6 +237,7 @@
    "alto": 777,
    "ancho": 50,
    "grosor": 19,
+   "modelo": "",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -238,6 +253,7 @@
    "alto": 777,
    "ancho": 50,
    "grosor": 19,
+   "modelo": "",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -253,6 +269,7 @@
    "alto": 778,
    "ancho": 398,
    "grosor": 19,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -268,6 +285,7 @@
    "alto": 777,
    "ancho": 447,
    "grosor": 18,
+   "modelo": "Laca",
    "acabado": "425-MENTA MATE",
    "ref": "",
    "continuacion": false,
@@ -279,10 +297,11 @@
   },
   {
    "id": "N",
-   "nombre": "Costado de sobreponer",
+   "nombre": "Costado",
    "alto": 890,
    "ancho": 603,
    "grosor": 19,
+   "modelo": "",
    "acabado": "425-MENTA MATE",
    "ref": "CFS60.90",
    "continuacion": false,
@@ -294,10 +313,11 @@
   },
   {
    "id": "P",
-   "nombre": "Costado de sobreponer",
+   "nombre": "Tapa",
    "alto": 603,
    "ancho": 650,
    "grosor": 12,
+   "modelo": "",
    "acabado": "425-MENTA MATE",
    "ref": "CSM2",
    "continuacion": false,
@@ -305,14 +325,15 @@
    "costado": true,
    "extra": false,
    "u0": 0,
-   "z0": 1462
+   "z0": 1450
   },
   {
    "id": "Q",
    "nombre": "Regleta",
    "alto": 997,
-   "ancho": 27,
+   "ancho": 147,
    "grosor": 18,
+   "modelo": "ANT",
    "acabado": "279-VISON R1007-ANT",
    "ref": "",
    "continuacion": false,
@@ -328,6 +349,7 @@
    "alto": 997,
    "ancho": 447,
    "grosor": 18,
+   "modelo": "ANT",
    "acabado": "279-VISON R1007-ANT",
    "ref": "",
    "continuacion": false,
@@ -343,6 +365,7 @@
    "alto": 997,
    "ancho": 447,
    "grosor": 18,
+   "modelo": "ANT",
    "acabado": "279-VISON R1007-ANT",
    "ref": "",
    "continuacion": false,
@@ -358,6 +381,7 @@
    "alto": 997,
    "ancho": 447,
    "grosor": 18,
+   "modelo": "ANT",
    "acabado": "279-VISON R1007-ANT",
    "ref": "A109.2P90",
    "continuacion": false,
@@ -373,6 +397,7 @@
    "alto": 997,
    "ancho": 447,
    "grosor": 18,
+   "modelo": "ANT",
    "acabado": "279-VISON R1007-ANT",
    "ref": "A109.2P90",
    "continuacion": false,
@@ -384,10 +409,11 @@
   },
   {
    "id": "V",
-   "nombre": "Costado de sobreponer",
+   "nombre": "Costado",
    "alto": 1000,
    "ancho": 353,
    "grosor": 12,
+   "modelo": "",
    "acabado": "279-VISON R1007-ANT",
    "ref": "CFS12.35.120",
    "continuacion": false,
@@ -399,10 +425,27 @@
   },
   {
    "id": "W",
-   "nombre": "Costado de sobreponer",
+   "nombre": "Balda 25",
+   "alto": 25,
+   "ancho": 420,
+   "grosor": 0,
+   "modelo": "",
+   "acabado": "169-NOGAL NATURAL",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 2752,
+   "z0": 1850
+  },
+  {
+   "id": "X",
+   "nombre": "Costado",
    "alto": 1000,
    "ancho": 550,
    "grosor": 12,
+   "modelo": "",
    "acabado": "279-VISON R1007-ANT",
    "ref": "CSM2",
    "continuacion": false,
@@ -411,7 +454,45 @@
    "extra": false,
    "u0": 2760,
    "z0": 1450
+  },
+  {
+   "id": "Y",
+   "nombre": "Balda 25",
+   "alto": 25,
+   "ancho": 420,
+   "grosor": 0,
+   "modelo": "",
+   "acabado": "169-NOGAL NATURAL",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 2772,
+   "z0": 1450
   }
+ ],
+ "despiece": [
+  [
+   "Y",
+   "Balda",
+   420,
+   200,
+   25,
+   "Lámina",
+   "169-NOGAL NATURAL",
+   ""
+  ],
+  [
+   "W",
+   "Balda",
+   420,
+   200,
+   25,
+   "Lámina",
+   "169-NOGAL NATURAL",
+   ""
+  ]
  ],
  "tramos": [
   [
@@ -586,6 +667,24 @@
     [
      "no",
      "W"
+    ]
+   ]
+  ],
+  [
+   "X",
+   [
+    [
+     "no",
+     "X"
+    ]
+   ]
+  ],
+  [
+   "Y",
+   [
+    [
+     "no",
+     "Y"
     ]
    ]
   ]

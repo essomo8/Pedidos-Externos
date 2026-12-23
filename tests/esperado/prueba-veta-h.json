@@ -3,6 +3,7 @@
  "veta": "H",
  "formato": "antiguo",
  "nfrentes": 8,
+ "npiezas": 8,
  "nmuebles": 5,
  "walls": [
   [
@@ -18,6 +19,7 @@
    "alto": 837,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -33,6 +35,7 @@
    "alto": 417,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -48,6 +51,7 @@
    "alto": 417,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -63,6 +67,7 @@
    "alto": 147,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -78,6 +83,7 @@
    "alto": 267,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -93,6 +99,7 @@
    "alto": 417,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -108,6 +115,7 @@
    "alto": 1397,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -123,6 +131,7 @@
    "alto": 837,
    "ancho": 597,
    "grosor": 19,
+   "modelo": "Lámina",
    "acabado": "168-NOGAL BLANQUEADO",
    "ref": "",
    "continuacion": false,
@@ -133,6 +142,7 @@
    "z0": 70
   }
  ],
+ "despiece": [],
  "tramos": [
   [
    "A",

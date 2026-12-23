@@ -1,0 +1,918 @@
+{
+ "order": "COOHOM NUEVO 4",
+ "veta": "V",
+ "formato": "nuevo",
+ "nfrentes": 27,
+ "npiezas": 43,
+ "nmuebles": 23,
+ "walls": [
+  [
+   1,
+   0,
+   960
+  ],
+  [
+   2,
+   1220,
+   3810.1
+  ],
+  [
+   3,
+   4070.1,
+   6070.1
+  ]
+ ],
+ "piezas": [
+  {
+   "id": "A",
+   "nombre": "Puerta base der",
+   "alto": 778,
+   "ancho": 858,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1,
+   "z0": 111
+  },
+  {
+   "id": "B",
+   "nombre": "Tirador pestaña",
+   "alto": 330,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 67,
+   "z0": 871.8
+  },
+  {
+   "id": "C",
+   "nombre": "Tirador pestaña",
+   "alto": 330,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 468.5,
+   "z0": 871.8
+  },
+  {
+   "id": "D",
+   "nombre": "Panel frontal fijo der",
+   "alto": 779,
+   "ancho": 50,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 860,
+   "z0": 111
+  },
+  {
+   "id": "E",
+   "nombre": "Regleta ciego der",
+   "alto": 779,
+   "ancho": 50,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 910,
+   "z0": 111
+  },
+  {
+   "id": "F",
+   "nombre": "B. decorativo botellero 12 mm",
+   "alto": 890,
+   "ancho": 155,
+   "grosor": 0,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "BDB12.15",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 1831.1,
+   "z0": 0
+  },
+  {
+   "id": "G1",
+   "nombre": "Puerta",
+   "alto": 37,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "BH1C60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1987.6,
+   "z0": 851.5
+  },
+  {
+   "id": "G2",
+   "nombre": "Gaveta",
+   "alto": 147,
+   "ancho": 597,
+   "grosor": 20,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "BH1C60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1987.6,
+   "z0": 111.5
+  },
+  {
+   "id": "J",
+   "nombre": "Puerta",
+   "alto": 777,
+   "ancho": 597,
+   "grosor": 20,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2586.8,
+   "z0": 111.5
+  },
+  {
+   "id": "K",
+   "nombre": "Tirador pestaña",
+   "alto": 500,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 2657.6,
+   "z0": 871.8
+  },
+  {
+   "id": "M",
+   "nombre": "Costado",
+   "alto": 2180,
+   "ancho": 603,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "CFS12.60.218",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 3186.1,
+   "z0": 10
+  },
+  {
+   "id": "N1",
+   "nombre": "Puerta base sola 2",
+   "alto": 1297,
+   "ancho": 597,
+   "grosor": 22,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3199.6,
+   "z0": 891.5
+  },
+  {
+   "id": "N2",
+   "nombre": "Puerta base sola",
+   "alto": 777,
+   "ancho": 597,
+   "grosor": 22,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 3199.6,
+   "z0": 111.5
+  },
+  {
+   "id": "P",
+   "nombre": "Tirador pestaña",
+   "alto": 777,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 3204.1,
+   "z0": 110
+  },
+  {
+   "id": "Q",
+   "nombre": "Tirador pestaña",
+   "alto": 300,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 3204.1,
+   "z0": 900
+  },
+  {
+   "id": "R",
+   "nombre": "Costado",
+   "alto": 2190,
+   "ancho": 603,
+   "grosor": 12,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "CFS12.60.220",
+   "continuacion": false,
+   "color": "gray",
+   "costado": true,
+   "extra": false,
+   "u0": 3798.1,
+   "z0": 2.5
+  },
+  {
+   "id": "S",
+   "nombre": "Balda atamborada",
+   "alto": 80,
+   "ancho": 800,
+   "grosor": 0,
+   "modelo": "",
+   "acabado": "300-ROBLE NATURAL",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 4070.1,
+   "z0": 902
+  },
+  {
+   "id": "T1",
+   "nombre": "Cacerolero superior",
+   "alto": 387,
+   "ancho": 797,
+   "grosor": 20,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "B2C1CI80",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4671.6,
+   "z0": 501.5
+  },
+  {
+   "id": "T2",
+   "nombre": "Cacerolero inferior",
+   "alto": 387,
+   "ancho": 797,
+   "grosor": 20,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "B2C1CI80",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 4671.6,
+   "z0": 111.5
+  },
+  {
+   "id": "U",
+   "nombre": "Tirador pestaña",
+   "alto": 700,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 4715.6,
+   "z0": 491.8
+  },
+  {
+   "id": "V",
+   "nombre": "Tirador pestaña",
+   "alto": 700,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 4717.4,
+   "z0": 871.8
+  },
+  {
+   "id": "W",
+   "nombre": "Puerta base der",
+   "alto": 778,
+   "ancho": 498,
+   "grosor": 19,
+   "modelo": "Lámina",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 5471.1,
+   "z0": 111
+  },
+  {
+   "id": "X",
+   "nombre": "Tirador pestaña",
+   "alto": 400,
+   "ancho": 37,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 5506.3,
+   "z0": 871.8
+  },
+  {
+   "id": "Y",
+   "nombre": "Panel frontal fijo der",
+   "alto": 779,
+   "ancho": 50,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 5970.1,
+   "z0": 111
+  },
+  {
+   "id": "Z",
+   "nombre": "Regleta ciego der",
+   "alto": 779,
+   "ancho": 50,
+   "grosor": 19,
+   "modelo": "",
+   "acabado": "163-BEIGE",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 6020.1,
+   "z0": 111
+  },
+  {
+   "id": "AA",
+   "nombre": "Regleta",
+   "alto": 717,
+   "ancho": 147,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "300-ROBLE NATURAL",
+   "ref": "",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1221.5,
+   "z0": 1483.5
+  },
+  {
+   "id": "AB",
+   "nombre": "A. decorativo 12 mm",
+   "alto": 720,
+   "ancho": 200,
+   "grosor": 0,
+   "modelo": "",
+   "acabado": "300-ROBLE NATURAL",
+   "ref": "AD12.78.20",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": true,
+   "u0": 1256.1,
+   "z0": 1482
+  },
+  {
+   "id": "AC",
+   "nombre": "Puerta",
+   "alto": 717,
+   "ancho": 527,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "300-ROBLE NATURAL",
+   "ref": "A72.1P60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1457.6,
+   "z0": 1483.5
+  },
+  {
+   "id": "AD",
+   "nombre": "Puerta",
+   "alto": 717,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "300-ROBLE NATURAL",
+   "ref": "A78.1P60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 1987.6,
+   "z0": 1483.5
+  },
+  {
+   "id": "AE",
+   "nombre": "Puerta",
+   "alto": 717,
+   "ancho": 597,
+   "grosor": 19,
+   "modelo": "Natura",
+   "acabado": "300-ROBLE NATURAL",
+   "ref": "A72.1P60",
+   "continuacion": false,
+   "color": "gray",
+   "costado": false,
+   "extra": false,
+   "u0": 2587.6,
+   "z0": 1483.5
+  }
+ ],
+ "despiece": [
+  [
+   "S",
+   "Balda atamborada",
+   800,
+   650,
+   80,
+   "Natura",
+   "300-ROBLE NATURAL",
+   ""
+  ],
+  [
+   "AB1",
+   "Balda",
+   231,
+   176,
+   19,
+   "",
+   "300-ROBLE NATURAL",
+   "AD12.78.20"
+  ],
+  [
+   "AB2",
+   "Costado 1",
+   720,
+   350,
+   12,
+   "",
+   "300-ROBLE NATURAL",
+   "AD12.78.20"
+  ],
+  [
+   "AB3",
+   "Costado 2",
+   720,
+   350,
+   12,
+   "",
+   "300-ROBLE NATURAL",
+   "AD12.78.20"
+  ],
+  [
+   "AB4",
+   "Base",
+   315,
+   176,
+   12,
+   "",
+   "300-ROBLE NATURAL",
+   "AD12.78.20"
+  ],
+  [
+   "AB5",
+   "Techo",
+   315,
+   176,
+   12,
+   "",
+   "300-ROBLE NATURAL",
+   "AD12.78.20"
+  ],
+  [
+   "AB6",
+   "Trasera",
+   713,
+   193,
+   12,
+   "",
+   "300-ROBLE NATURAL",
+   "AD12.78.20"
+  ],
+  [
+   "F1",
+   "Balda 1",
+   461,
+   138,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F2",
+   "Balda 2",
+   461,
+   138,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F3",
+   "Balda 3",
+   461,
+   138,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F4",
+   "Balda 4",
+   461,
+   138,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F5",
+   "Costado 1",
+   780,
+   580,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F6",
+   "Costado 2",
+   780,
+   580,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F7",
+   "Base",
+   545,
+   126,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F8",
+   "Techo",
+   545,
+   126,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ],
+  [
+   "F9",
+   "Trasera",
+   773,
+   143,
+   12,
+   "",
+   "163-BEIGE",
+   "BDB12.15"
+  ]
+ ],
+ "tramos": [
+  [
+   "A",
+   [
+    [
+     "no",
+     "A"
+    ]
+   ]
+  ],
+  [
+   "B",
+   [
+    [
+     "no",
+     "B"
+    ]
+   ]
+  ],
+  [
+   "C",
+   [
+    [
+     "no",
+     "C"
+    ]
+   ]
+  ],
+  [
+   "D",
+   [
+    [
+     "no",
+     "D"
+    ]
+   ]
+  ],
+  [
+   "E",
+   [
+    [
+     "no",
+     "E"
+    ]
+   ]
+  ],
+  [
+   "F",
+   [
+    [
+     "no",
+     "F"
+    ]
+   ]
+  ],
+  [
+   "G",
+   [
+    [
+     "no",
+     "G1"
+    ],
+    [
+     "no",
+     "G2"
+    ]
+   ]
+  ],
+  [
+   "J",
+   [
+    [
+     "no",
+     "J"
+    ]
+   ]
+  ],
+  [
+   "K",
+   [
+    [
+     "no",
+     "K"
+    ]
+   ]
+  ],
+  [
+   "M",
+   [
+    [
+     "no",
+     "M"
+    ]
+   ]
+  ],
+  [
+   "N",
+   [
+    [
+     "no",
+     "N1,N2"
+    ]
+   ]
+  ],
+  [
+   "P",
+   [
+    [
+     "no",
+     "P"
+    ]
+   ]
+  ],
+  [
+   "Q",
+   [
+    [
+     "no",
+     "Q"
+    ]
+   ]
+  ],
+  [
+   "R",
+   [
+    [
+     "no",
+     "R"
+    ]
+   ]
+  ],
+  [
+   "S",
+   [
+    [
+     "no",
+     "S"
+    ]
+   ]
+  ],
+  [
+   "T",
+   [
+    [
+     "no",
+     "T1,T2"
+    ]
+   ]
+  ],
+  [
+   "U",
+   [
+    [
+     "no",
+     "U"
+    ]
+   ]
+  ],
+  [
+   "V",
+   [
+    [
+     "no",
+     "V"
+    ]
+   ]
+  ],
+  [
+   "W",
+   [
+    [
+     "no",
+     "W"
+    ]
+   ]
+  ],
+  [
+   "X",
+   [
+    [
+     "no",
+     "X"
+    ]
+   ]
+  ],
+  [
+   "Y",
+   [
+    [
+     "no",
+     "Y"
+    ]
+   ]
+  ],
+  [
+   "Z",
+   [
+    [
+     "no",
+     "Z"
+    ]
+   ]
+  ],
+  [
+   "AA",
+   [
+    [
+     "no",
+     "AA"
+    ]
+   ]
+  ],
+  [
+   "AB",
+   [
+    [
+     "no",
+     "AB"
+    ]
+   ]
+  ],
+  [
+   "AC",
+   [
+    [
+     "no",
+     "AC"
+    ]
+   ]
+  ],
+  [
+   "AD",
+   [
+    [
+     "no",
+     "AD"
+    ]
+   ]
+  ],
+  [
+   "AE",
+   [
+    [
+     "no",
+     "AE"
+    ]
+   ]
+  ]
+ ]
+}

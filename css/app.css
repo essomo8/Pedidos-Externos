@@ -42,13 +42,32 @@ body{background:var(--paper);color:var(--ink);font:15px/1.5 Lato,system-ui,sans-
 .quitar-fila{appearance:none;border:1px solid #d9b3b3;background:#fff;color:#a32d2d;width:18px;height:18px;border-radius:50%;
   font:700 12px/14px Lato,sans-serif;padding:0;margin-right:6px;cursor:pointer;vertical-align:middle;float:left}
 .quitar-fila:hover{background:#a32d2d;color:#fff}
+.comentar-fila{appearance:none;border:1px solid #d3c28f;background:#fff;color:#854F0B;border-radius:9px;font:700 10.5px/16px Lato,sans-serif;padding:0 7px;margin-left:8px;cursor:pointer;float:right;white-space:nowrap}
+.comentar-fila:hover{background:#854F0B;color:#fff}
+.editando .informe .coment:empty::before{content:'Escribe el comentario…';color:#b9a575;font-weight:400}
+.editando .informe .coment{outline:1px dashed #d3c28f;background:#fffaf0;padding:1px 4px;min-height:1.3em}
+.editando .informe .obs-texto:empty::before{content:'Escribe aquí las observaciones del pedido…';color:#b9a575}
 .pie{text-align:center;color:var(--dim);font-size:12px;padding:0 0 24px}
+.nota-vitrinas{font-size:12.5px;color:var(--dim);margin:-6px 0 14px}
 @page{size:A4;margin:12mm}
 @media print{
   html{zoom:.85}
   body{background:#fff}
-  .barra,.carga,.resumen,.pestanas,.acciones,.barra-edicion,.pie,.quitar-fila{display:none!important}
+  .barra,.carga,.resumen,.pestanas,.acciones,.nota-vitrinas,.barra-edicion,.pie,.quitar-fila,.comentar-fila{display:none!important}
+  .informe .coment:empty,.informe .observaciones.vacia{display:none!important}
   .informe [contenteditable]{outline:none!important;background:none!important}
   .wrap{max-width:none;padding:0}
   #informes .informe{border:0;padding:0;border-radius:0}
 }
+.materiales{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:10px 14px;margin:0 0 16px}
+.materiales summary{font-weight:700;cursor:pointer}
+.materiales p{color:var(--dim);font-size:13px;margin:6px 0 8px}
+.materiales .scroll{overflow-x:auto}
+.materiales table{border-collapse:collapse;width:100%;font-size:13.5px}
+.materiales th{text-align:left;font-size:11px;color:var(--dim);padding:4px 10px 4px 0;border-bottom:1px solid var(--rule)}
+.materiales td{padding:5px 10px 5px 0;border-bottom:1px solid var(--rule)}
+.materiales tr.no td{color:var(--dim)}
+.materiales select{font:inherit;padding:5px 8px;border:1px solid #b9b5aa;border-radius:5px;background:#fff;color:var(--ink)}
+.materiales select.falta{border-color:#b5651d;background:#fff8e6}
+.materiales input{width:18px;height:18px}
+@media print{.materiales{display:none!important}}

@@ -9,7 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/app.css">
+<!-- Al publicar una versión nueva, cambia el número ?v= de estas líneas: así los navegadores cargan los archivos nuevos y no los guardados. -->
+<link rel="stylesheet" href="css/app.css?v=1.4.1">
 </head>
 <body>
 <header class="barra">
@@ -38,17 +39,25 @@
       </div>
       <button type="button" id="otro" class="boton sec">Abrir otro JSON</button>
     </div>
+    <details id="materiales" class="materiales" open>
+      <summary>Materiales del pedido</summary>
+      <p>Marca los que se piden, di si son madera (con veta) o laca, y elige el distribuidor. Los que están sin marcar no salen en ningún informe.</p>
+      <div class="scroll"><table><thead><tr><th>Se pide</th><th>Material</th><th>Piezas</th><th>Tipo</th><th>Distribuidor</th></tr></thead><tbody id="lista-materiales"></tbody></table></div>
+    </details>
     <div id="pestanas" class="pestanas" role="tablist" aria-label="Informes por acabado"></div>
     <div class="acciones">
       <button type="button" id="editar" class="boton sec" aria-pressed="false">Editar</button>
       <button type="button" id="imprimir" class="boton">Imprimir o guardar PDF</button>
       <button type="button" id="descargar" class="boton sec">Descargar HTML</button>
       <button type="button" id="descargar-todos" class="boton sec" hidden>Descargar todos</button>
+      <button type="button" id="descargar-vitrinas" class="boton sec" hidden>Descargar .vitrina.json</button>
     </div>
+    <p id="nota-vitrinas" class="nota-vitrinas" hidden>El botón <b>Descargar .vitrina.json</b> guarda un archivo por vitrina para abrirlo en el programa de vitrinas con «Abrir proyecto…». Sale de los datos del JSON de Coohom: lo que cambies a mano en este informe no pasa al archivo.</p>
     <div id="barra-edicion" class="barra-edicion" hidden>
-      <span>Pulsa en cualquier dato de la tabla o de la cabecera para cambiarlo. Con <b>×</b> quitas una fila. El croquis y los dibujos no cambian.</span>
+      <span>Pulsa en cualquier dato de la tabla o de la cabecera para cambiarlo. Con <b>×</b> quitas una fila y con <b>+ Comentario</b> le pones una nota a esa pieza. El croquis y los dibujos no cambian.</span>
       <span class="botones-edicion">
         <button type="button" id="anadir" class="boton sec">Añadir fila</button>
+        <button type="button" id="observaciones" class="boton sec">Observaciones</button>
         <button type="button" id="restaurar" class="boton sec" disabled>Deshacer cambios</button>
       </span>
     </div>
@@ -58,9 +67,11 @@
 
 <footer class="pie">SOLA Cocinas · Pedido frentes <span id="version"></span></footer>
 
-<script src="js/logo.js"></script>
-<script src="js/calculo.js"></script>
-<script src="js/informe.js"></script>
-<script src="js/app.js"></script>
+<script src="js/logo.js?v=1.4.1"></script>
+<script src="js/calculo.js?v=1.4.1"></script>
+<script src="js/vitrinas.js?v=1.4.1"></script>
+<script src="js/informe.js?v=1.4.1"></script>
+<script src="js/informe-vitrinas.js?v=1.4.1"></script>
+<script src="js/app.js?v=1.4.1"></script>
 </body>
 </html>
